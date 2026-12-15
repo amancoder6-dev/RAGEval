@@ -1,0 +1,146 @@
+from __future__ import annotations
+
+import time
+from typing import Any
+
+import tiktoken
+from openai import OpenAI
+from pydantic import BaseModel
+
+from src.config import Settings
+from src.guardrails import apply_guardrails
+from src.observability import LLMTrace, ToolTrace, estimate_cost, new_trace
+from src.retrieval.search import Retriever
+
+
+class GroundingJudgment(BaseModel):
+    is_grounded: bool
+    unsupported_claims: list[str]
+
+
+def retrieve_node(state: dict, retriever: Retriever, settings: Settings) -> dict:
+    query = state["query"]
+    method = state["method"]
+    start = time.perf_counter()
+    if method == "simple":
+        chunks, latency = retriever.dense_search("rag_simple", query, 5)
+    elif method == "semantic":
+        chunks, latency = retriever.dense_search("rag_semantic", query, 5)
+    elif method == "hybrid":
+        chunks, latency = retriever.hybrid_search(query, 5)
+    else:
+        chunks, latency = retriever.rerank_search(query, settings.reranker_model, 5)
+    result_latency = max(latency, (time.perf_counter() - start) * 1000)
+    trace = state.get("trace")
+    if trace is not None:
+        trace.tool_calls.append(ToolTrace(
+            name=f"retrieve_{method}",
+            arguments={"query": query, "top_k": 5},
+            result=[{"doc_path": c["doc_path"], "section": c["section"], "rank": c["rank"]} for c in chunks],
+            latency_ms=result_latency,
+        ))
+    return {**state, "chunks": chunks, "retrieval_latency_ms": result_latency}
+
+
+def grade_relevance_node(state: dict) -> dict:
+    guardrail = apply_guardrails(state["query"])
+    if guardrail:
+        return {**state, "answer": guardrail, "is_grounded": True, "faithfulness_notes": ["blocked_by_guardrails"]}
+    return state
+
+
+def generate_node(state: dict, settings: Settings) -> dict:
+    if "answer" in state and state["answer"]:
+        return state
+    context = "\n\n".join(
+        f"[{c['doc_path']} § {c['section']}]\n{c['text']}"
+        for c in state.get("chunks", [])
+    )
+    prompt = (
+        "Answer strictly using the provided context chunks with inline [doc_path § section] citations. "
+        "If the context does not contain the answer, respond exactly with: INSUFFICIENT_CONTEXT.\n\n"
+        f"Question: {state['query']}\n\nContext:\n{context}"
+    )
+    answer = "INSUFFICIENT_CONTEXT"
+    if settings.groq_api_key or settings.openai_api_key:
+        key = settings.groq_api_key or settings.openai_api_key
+        base_url = settings.groq_base_url if settings.groq_api_key else settings.openai_base_url
+        client = OpenAI(api_key=key, base_url=base_url)
+        start = time.perf_counter()
+        completion = None
+        last_error: Exception | None = None
+        for attempt in range(6):
+            try:
+                time.sleep(0.5)
+                completion = client.chat.completions.create(
+                    model=settings.llm_model,
+                    messages=[{"role": "system", "content": "You are a grounded RAG assistant."}, {"role": "user", "content": prompt}],
+                    temperature=0.0,
+                )
+                break
+            except Exception as error:
+                last_error = error
+                status_code = getattr(error, "status_code", None)
+                if status_code != 429 and attempt >= 2:
+                    break
+                retry_after = 2.0 * (attempt + 1)
+                response = getattr(error, "response", None)
+                if response is not None:
+                    retry_after = float(response.headers.get("retry-after", retry_after))
+                time.sleep(min(retry_after, 15.0))
+        if completion is None:
+            answer = "INSUFFICIENT_CONTEXT"
+            latency = (time.perf_counter() - start) * 1000
+            trace = state.get("trace")
+            if trace is not None:
+                trace.llm_calls.append(LLMTrace(
+                    model=settings.llm_model,
+                    input_tokens=0,
+                    output_tokens=0,
+                    latency_ms=latency,
+                    estimated_cost=0.0,
+                    input_preview=prompt[:500],
+                    output_preview=f"LLM_ERROR: {type(last_error).__name__}",
+                ))
+            return {**state, "answer": answer, "citations": [
+                f"{c['doc_path']} § {c['section']}" for c in state.get("chunks", [])
+            ]}
+        latency = (time.perf_counter() - start) * 1000
+        answer = completion.choices[0].message.content or "INSUFFICIENT_CONTEXT"
+        usage = completion.usage
+        input_tokens = usage.prompt_tokens if usage else 0
+        output_tokens = usage.completion_tokens if usage else 0
+        cost = estimate_cost(settings.llm_model, input_tokens, output_tokens)
+        trace = state.get("trace")
+        if trace is not None:
+            trace.llm_calls.append(LLMTrace(
+                model=settings.llm_model,
+                input_tokens=input_tokens,
+                output_tokens=output_tokens,
+                latency_ms=latency,
+                estimated_cost=cost,
+                input_preview=prompt[:500],
+                output_preview=answer[:500],
+            ))
+            trace.total_cost += cost
+    return {**state, "answer": answer, "citations": [
+        f"{c['doc_path']} § {c['section']}" for c in state.get("chunks", [])
+    ]}
+
+
+def verify_faithfulness_node(state: dict) -> dict:
+    answer = state.get("answer", "")
+    if answer == "INSUFFICIENT_CONTEXT":
+        return {**state, "is_grounded": True, "faithfulness_notes": []}
+    context = " ".join(chunk["text"].lower() for chunk in state.get("chunks", []))
+    words = {word.strip(".,;:()[]\"'") for word in answer.lower().split()}
+    substantial = [word for word in words if len(word) >= 7]
+    unsupported = [
+        word for word in substantial
+        if word not in context and not any(word in context_word for context_word in context.split())
+    ]
+    return {
+        **state,
+        "is_grounded": not unsupported,
+        "faithfulness_notes": unsupported,
+    }

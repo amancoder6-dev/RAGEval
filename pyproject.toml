@@ -1,0 +1,33 @@
+[project]
+name = "rageval"
+version = "0.1.0"
+description = "Production RAG evaluation harness"
+readme = "README.md"
+authors = [
+    { name = "amancoder6-dev", email = "amancoder6@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "qdrant-client[fastembed]>=1.12.0",
+    "sentence-transformers>=3.3.0",
+    "langgraph>=0.2.60",
+    "langchain-core>=0.3.0",
+    "openai>=1.58.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.7.0",
+    "python-dotenv>=1.0.1",
+    "numpy>=2.0.0",
+    "markdown-it-py>=3.0.0",
+    "tiktoken>=0.8.0",
+    "pytest>=8.3.0",
+]
+
+[project.scripts]
+rageval = "rageval:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
