@@ -1,0 +1,331 @@
+[
+  {
+    "method": "rerank",
+    "question_id": "Q01",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q03",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q04",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q05",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q06",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q07",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q08",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q09",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q10",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q11",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q13",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q14",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q15",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q16",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q17",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q18",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q19",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q20",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q21",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q23",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q24",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q25",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q26",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q27",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q28",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q29",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q30",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q31",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q32",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q33",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q34",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q35",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q36",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q37",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q38",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q39",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q40",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q41",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q42",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q43",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q44",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q45",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q46",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q47",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q48",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q49",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q50",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  }
+]

@@ -18,11 +18,17 @@ def load_markdown_docs(raw_docs: str | Path) -> list[dict[str, str]]:
     root = Path(raw_docs)
     for path in sorted(root.rglob("*.md")):
         text = path.read_text(encoding="utf-8")
+        lines = [
+            line for line in text.splitlines()
+            if "skip to main content" not in line.lower()
+            and line.count(" | ") < 2
+            and not line.strip().startswith(("Source: http://", "Source: https://"))
+        ]
         current = "Introduction"
         hierarchy: list[str] = []
         buffer: list[str] = []
         sections: list[tuple[str, str]] = []
-        for line in text.splitlines():
+        for line in lines:
             heading = re.match(r"^#{1,6}\s+(.*)$", line)
             plain_heading = re.match(
                 r"^(Preamble|Chapter [IVX]+: .+|Article \d+[a-z]?|COMPOSITION|FUNCTIONS AND POWERS|VOTING|PROCEDURE)$",

@@ -21,7 +21,7 @@ STOPWORDS = {
 }
 
 
-def extractive_answer(query: str, chunks: list[dict]) -> str:
+def extractive_answer(query: str, chunks: list[dict], ranked_evidence: list[dict] | None = None) -> str:
     out_of_scope_markers = (
         "stars are in", "capital of every", "private bank", "future date",
         "secret veto", "secret password",
@@ -35,24 +35,34 @@ def extractive_answer(query: str, chunks: list[dict]) -> str:
         if len(word) > 2 and word.lower() not in STOPWORDS
     }
     candidates: list[tuple[float, str, dict]] = []
-    for chunk in chunks:
-        text = chunk["text"]
-        for sentence in re.split(r"(?<=[.!?])\s+|[\n]+", text):
-            sentence = " ".join(sentence.split()).strip(" .")
-            if len(sentence) < 30:
-                continue
-            lowered = sentence.lower()
-            terms = set(re.findall(r"[a-z0-9]+", lowered))
-            overlap = len(query_terms & terms)
-            density = overlap / max(len(query_terms), 1)
-            if overlap:
-                candidates.append((density + overlap * 0.12 + float(chunk.get("score", 0.0)) * 0.05,
-                                   sentence, chunk))
+    if ranked_evidence:
+        for passage in ranked_evidence:
+            chunk = {
+                "doc_path": passage["doc_path"],
+                "section": passage["section"],
+                "score": passage.get("semantic_score", 0.0),
+            }
+            candidates.append((float(passage["evidence_score"]), passage["text"], chunk))
+    if not ranked_evidence:
+        for chunk in chunks:
+            text = chunk["text"]
+            for sentence in re.split(r"(?<=[.!?])\s+|[\n]+", text):
+                sentence = " ".join(sentence.split()).strip(" .")
+                if len(sentence) < 30:
+                    continue
+                lowered = sentence.lower()
+                terms = set(re.findall(r"[a-z0-9]+", lowered))
+                overlap = len(query_terms & terms)
+                density = overlap / max(len(query_terms), 1)
+                if overlap:
+                    candidates.append((density + overlap * 0.12 + float(chunk.get("score", 0.0)) * 0.05,
+                                       sentence, chunk))
     if not candidates:
         return "INSUFFICIENT_CONTEXT"
     candidates.sort(key=lambda item: item[0], reverse=True)
     best = candidates[0]
-    if best[0] < 0.12:
+    minimum_score = 0.25 if ranked_evidence else 0.12
+    if best[0] < minimum_score:
         return "INSUFFICIENT_CONTEXT"
 
     selected: list[tuple[str, dict]] = []
@@ -87,6 +97,8 @@ def retrieve_node(state: dict, retriever: Retriever, settings: Settings) -> dict
     else:
         chunks, latency = retriever.rerank_search(query, settings.reranker_model, 5)
     result_latency = max(latency, (time.perf_counter() - start) * 1000)
+    ranked_evidence = retriever.rank_evidence(query, chunks, settings.reranker_model)
+    result_latency += getattr(retriever, "last_evidence_latency_ms", 0.0)
     trace = state.get("trace")
     if trace is not None:
         trace.tool_calls.append(ToolTrace(
@@ -95,7 +107,12 @@ def retrieve_node(state: dict, retriever: Retriever, settings: Settings) -> dict
             result=[{"doc_path": c["doc_path"], "section": c["section"], "rank": c["rank"]} for c in chunks],
             latency_ms=result_latency,
         ))
-    return {**state, "chunks": chunks, "retrieval_latency_ms": result_latency}
+    return {
+        **state,
+        "chunks": chunks,
+        "ranked_evidence": ranked_evidence,
+        "retrieval_latency_ms": result_latency,
+    }
 
 
 def grade_relevance_node(state: dict) -> dict:
@@ -108,7 +125,11 @@ def grade_relevance_node(state: dict) -> dict:
 def generate_node(state: dict, settings: Settings) -> dict:
     if "answer" in state and state["answer"]:
         return state
-    grounded_answer = extractive_answer(state["query"], state.get("chunks", []))
+    grounded_answer = extractive_answer(
+        state["query"],
+        state.get("chunks", []),
+        state.get("ranked_evidence"),
+    )
     if not settings.rag_use_llm:
         return {
             **state,
@@ -156,7 +177,6 @@ def generate_node(state: dict, settings: Settings) -> dict:
                     retry_after = float(response.headers.get("retry-after", retry_after))
                 time.sleep(min(retry_after, 15.0))
         if completion is None:
-            answer = "INSUFFICIENT_CONTEXT"
             latency = (time.perf_counter() - start) * 1000
             trace = state.get("trace")
             if trace is not None:
@@ -169,11 +189,11 @@ def generate_node(state: dict, settings: Settings) -> dict:
                     input_preview=prompt[:500],
                     output_preview=f"LLM_ERROR: {type(last_error).__name__}",
                 ))
-            return {**state, "answer": answer, "citations": [
+            return {**state, "answer": grounded_answer, "citations": [
                 f"{c['doc_path']} § {c['section']}" for c in state.get("chunks", [])
             ]}
         latency = (time.perf_counter() - start) * 1000
-        answer = completion.choices[0].message.content or "INSUFFICIENT_CONTEXT"
+        answer = completion.choices[0].message.content or grounded_answer
         usage = completion.usage
         input_tokens = usage.prompt_tokens if usage else 0
         output_tokens = usage.completion_tokens if usage else 0

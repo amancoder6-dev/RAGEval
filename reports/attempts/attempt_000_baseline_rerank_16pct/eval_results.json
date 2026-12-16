@@ -1,0 +1,1975 @@
+{
+  "thresholds": {
+    "best_method": "rerank",
+    "min_retrieval_hit_at_5": 0.86,
+    "min_mrr_at_5": 0.72,
+    "min_answer_accuracy": 0.84,
+    "max_hallucination_rate": 0.05,
+    "require_rerank_beats_simple": true
+  },
+  "methods": [
+    {
+      "method": "rerank",
+      "retrieval_hit_at_5": 0.82,
+      "mrr_at_5": 0.6963333333333334,
+      "answer_accuracy": 0.16,
+      "hallucination_rate": 0.018571428571428572,
+      "avg_latency_ms": 924.2665879940614,
+      "elapsed_ms": 4228947.578199906
+    }
+  ],
+  "per_question": {
+    "rerank": [
+      {
+        "question_id": "Q01",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 0.5,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 4489.052699878812,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 1",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Preamble",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 76",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 105",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 2",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The Charter seeks to save succeeding generations from war and reaffirm faith in fundamental human rights, dignity, equal rights, justice, and social progress."
+      },
+      {
+        "question_id": "Q02",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": true,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 1197.9960999451578,
+        "generated_answer": "The United Nations is founded on the principle of the sovereign equality of all its Members【un-charter.md § Un Charter § Article 2】.",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 2",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 78",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 2",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 74",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 73",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Article 2 establishes the sovereign equality of all United Nations Members."
+      },
+      {
+        "question_id": "Q03",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 1132.8883999958634,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 2",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 33",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 37",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 52",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 35",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Members must settle disputes by peaceful means in a way that does not endanger international peace, security, or justice."
+      },
+      {
+        "question_id": "Q04",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 1154.0289998520166,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 24",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 26",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 106",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 54",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 28",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Article 24 gives the Security Council primary responsibility for the maintenance of international peace and security."
+      },
+      {
+        "question_id": "Q05",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 1006.8894999567419,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 23",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 27",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 23",
+            "rank": 3
+          },
+          {
+            "doc_path": "international-court-of-justice.md",
+            "section": "International Court Of Justice § Article 12",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 111",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The Security Council has fifteen members."
+      },
+      {
+        "question_id": "Q06",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 1400.1706999260932,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 27",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 111",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 18",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 48",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 36",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Procedural decisions require an affirmative vote of nine members."
+      },
+      {
+        "question_id": "Q07",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 930.9110001195222,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 23",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 27",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 111",
+            "rank": 3
+          },
+          {
+            "doc_path": "international-court-of-justice.md",
+            "section": "International Court Of Justice § Article 10",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 23",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The permanent members are China, France, Russia, the United Kingdom, and the United States."
+      },
+      {
+        "question_id": "Q08",
+        "category": "single_hop_factual",
+        "retrieval_hit": false,
+        "mrr": 0.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 928.8506000302732,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 2
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 3
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 4
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The WTO is the international organization dealing with the rules of trade between nations."
+      },
+      {
+        "question_id": "Q09",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 0.2,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 1103.1262001488358,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 2
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 3
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 4
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "It requires treating trading partners equally, generally avoiding discrimination between like imported products from different members."
+      },
+      {
+        "question_id": "Q10",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 0.3333333333333333,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 1060.8768998645246,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 2
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 3
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 4
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Imported and locally produced goods and services must generally receive equal competitive treatment under national treatment."
+      },
+      {
+        "question_id": "Q11",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 850.0069999136031,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-peacekeeping-mandates.md",
+            "section": "Un Peacekeeping Mandates",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "UN peacekeeping is based on consent of the parties, impartiality, and non-use of force except in self-defense or defense of the mandate."
+      },
+      {
+        "question_id": "Q12",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 0.5,
+        "answer_correct": true,
+        "hallucinated": true,
+        "hallucination_score": 0.4285714285714286,
+        "latency_ms": 693.4222998097539,
+        "generated_answer": "United Nations peacekeeping missions are authorized by the UN Security Council【un-peacekeeping-mandates.md § Un Peacekeeping Mandates】.",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-peacekeeping-mandates.md",
+            "section": "Un Peacekeeping Mandates",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-peacekeeping-mandates.md",
+            "section": "Un Peacekeeping Mandates",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-peacekeeping-mandates.md",
+            "section": "Un Peacekeeping Mandates",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The UN Security Council authorizes peacekeeping operations."
+      },
+      {
+        "question_id": "Q13",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 0.5,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 750.9125000797212,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "international-court-of-justice.md",
+            "section": "International Court Of Justice § Article 10",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 27",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 23",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 5",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 40",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "A permanent member can cast a veto."
+      },
+      {
+        "question_id": "Q14",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 958.2797000184655,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 18",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 9",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 19",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 109",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 61",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Each member of the General Assembly has one vote."
+      },
+      {
+        "question_id": "Q15",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 964.1898998524994,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 1
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 2
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 3
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 4
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The Vienna Convention governs treaties between states, including their conclusion, entry into force, interpretation, amendment, termination, and invalidity."
+      },
+      {
+        "question_id": "Q16",
+        "category": "single_hop_factual",
+        "retrieval_hit": false,
+        "mrr": 0.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 811.4667998161167,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "international-court-of-justice.md",
+            "section": "International Court Of Justice § Article 38",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 92",
+            "rank": 2
+          },
+          {
+            "doc_path": "international-court-of-justice.md",
+            "section": "International Court Of Justice § Article 36",
+            "rank": 3
+          },
+          {
+            "doc_path": "international-court-of-justice.md",
+            "section": "International Court Of Justice § Article 29",
+            "rank": 4
+          },
+          {
+            "doc_path": "international-court-of-justice.md",
+            "section": "International Court Of Justice § Article 50",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The ICJ settles legal disputes between states and gives advisory opinions on legal questions referred by authorized UN bodies."
+      },
+      {
+        "question_id": "Q17",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 883.0591000150889,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 1
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 2
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 3
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 4
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The African Union promotes unity, solidarity, sovereignty, territorial integrity, and sustainable development among African states."
+      },
+      {
+        "question_id": "Q18",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 799.0540999453515,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 1
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 2
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 3
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 4
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The African Union promotes unity, solidarity, sovereignty, territorial integrity, and sustainable development among African states."
+      },
+      {
+        "question_id": "Q19",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 753.2248999923468,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 1
+          },
+          {
+            "doc_path": "international-court-of-justice.md",
+            "section": "International Court Of Justice § Article 36",
+            "rank": 2
+          },
+          {
+            "doc_path": "international-court-of-justice.md",
+            "section": "International Court Of Justice § Article 48",
+            "rank": 3
+          },
+          {
+            "doc_path": "international-court-of-justice.md",
+            "section": "International Court Of Justice § Article 37",
+            "rank": 4
+          },
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The ICC prosecutes genocide, crimes against humanity, war crimes, and the crime of aggression."
+      },
+      {
+        "question_id": "Q20",
+        "category": "single_hop_factual",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 758.8245999068022,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 1
+          },
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 2
+          },
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 3
+          },
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 4
+          },
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The Geneva Conventions and their Additional Protocols establish protections for civilians and people no longer participating in hostilities."
+      },
+      {
+        "question_id": "Q21",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 769.1335999406874,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 2",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 73",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 76",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 50",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 104",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Article 2(4)"
+      },
+      {
+        "question_id": "Q22",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": true,
+        "hallucinated": true,
+        "hallucination_score": 0.5,
+        "latency_ms": 865.9353000111878,
+        "generated_answer": "The WTO principle that requires equal treatment of all trading partners is the **most‑favoured‑nation (MFN) principle**【wto‑principles.md § Wto Principles】.",
+        "retrieved_chunks": [
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 2
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 3
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 4
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Most-favored-nation treatment"
+      },
+      {
+        "question_id": "Q23",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 679.0271000936627,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 2
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 3
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 4
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "National treatment"
+      },
+      {
+        "question_id": "Q24",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 676.8571001011878,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-peacekeeping-mandates.md",
+            "section": "Un Peacekeeping Mandates",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Consent, impartiality, and non-use of force except in self-defense or defense of the mandate"
+      },
+      {
+        "question_id": "Q25",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 0.5,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 812.6075000036508,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-peacekeeping-mandates.md",
+            "section": "Un Peacekeeping Mandates",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-peacekeeping-mandates.md",
+            "section": "Un Peacekeeping Mandates",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Security Council"
+      },
+      {
+        "question_id": "Q26",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 829.3953000102192,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 23",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 5",
+            "rank": 2
+          },
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 6",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 108",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Veto"
+      },
+      {
+        "question_id": "Q27",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 799.2857000790536,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 18",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 109",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 9",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 27",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 108",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "One"
+      },
+      {
+        "question_id": "Q28",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 795.7369999494404,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 1
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 2
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 3
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 4
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Vienna Convention on the Law of Treaties"
+      },
+      {
+        "question_id": "Q29",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 0.25,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 608.6824000813067,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 2",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 33",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 35",
+            "rank": 3
+          },
+          {
+            "doc_path": "international-court-of-justice.md",
+            "section": "International Court Of Justice § Article 40",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 32",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "International Court of Justice"
+      },
+      {
+        "question_id": "Q30",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 731.6894000396132,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 1
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 2
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 3
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 4
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "African Union"
+      },
+      {
+        "question_id": "Q31",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 915.2306001633406,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 1
+          },
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 2
+          },
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 3
+          },
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 4
+          },
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Crime against humanity"
+      },
+      {
+        "question_id": "Q32",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 823.0405000504106,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 1
+          },
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 2
+          },
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 3
+          },
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 4
+          },
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Geneva Conventions"
+      },
+      {
+        "question_id": "Q33",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 681.6231000702828,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 2",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 11",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 74",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 79",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 14",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Domestic jurisdiction"
+      },
+      {
+        "question_id": "Q34",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 732.8126998618245,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 18",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 109",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 111",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 108",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 35",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Two-thirds majority"
+      },
+      {
+        "question_id": "Q35",
+        "category": "exact_identifier",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 755.1233000122011,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 1
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 2
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 3
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 4
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "African Union"
+      },
+      {
+        "question_id": "Q36",
+        "category": "multi_section_synthesis",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 881.7320999223739,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 24",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 1",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 43",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 39",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 48",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Article 2 requires peaceful settlement and prohibits force inconsistent with UN purposes, while Article 24 gives the Security Council primary responsibility for international peace and security."
+      },
+      {
+        "question_id": "Q37",
+        "category": "multi_section_synthesis",
+        "retrieval_hit": true,
+        "mrr": 0.2,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 732.7939001843333,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 2
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 3
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 4
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Most-favored-nation treatment requires equal treatment among trading partners, and national treatment requires equal competitive conditions for imported and domestic products."
+      },
+      {
+        "question_id": "Q38",
+        "category": "multi_section_synthesis",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 715.4488998930901,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-peacekeeping-mandates.md",
+            "section": "Un Peacekeeping Mandates",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Peacekeeping relies on host-party consent and impartial implementation, while force is restricted to self-defense or defense of the mandate."
+      },
+      {
+        "question_id": "Q39",
+        "category": "multi_section_synthesis",
+        "retrieval_hit": false,
+        "mrr": 0.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 729.6695001423359,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 48",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 39",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 51",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The Security Council authorizes and frames mandates, but substantive action can be blocked when a permanent member exercises a veto."
+      },
+      {
+        "question_id": "Q40",
+        "category": "multi_section_synthesis",
+        "retrieval_hit": true,
+        "mrr": 0.5,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 644.7730001527816,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 78",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 2",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 8",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 2",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 45",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Sovereign equality and domestic jurisdiction protect states from intervention in internal matters, subject to charter-authorized enforcement measures."
+      },
+      {
+        "question_id": "Q41",
+        "category": "multi_section_synthesis",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 895.8217999897897,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 1
+          },
+          {
+            "doc_path": "international-court-of-justice.md",
+            "section": "International Court Of Justice § Article 36",
+            "rank": 2
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 3
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 4
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Treaty law regulates the conclusion and obligations of agreements, while only competent states and their consent create or change treaty commitments."
+      },
+      {
+        "question_id": "Q42",
+        "category": "multi_section_synthesis",
+        "retrieval_hit": false,
+        "mrr": 0.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 853.2485000323504,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 1
+          },
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 2
+          },
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 3
+          },
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 4
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The ICJ resolves legal disputes and gives opinions under international law, while the Geneva Conventions establish humanitarian rules for armed conflict."
+      },
+      {
+        "question_id": "Q43",
+        "category": "multi_section_synthesis",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 784.5993000082672,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 1
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 2
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 3
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 4
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The African Union promotes regional unity and development, while the WTO provides nondiscriminatory multilateral rules for international trade."
+      },
+      {
+        "question_id": "Q44",
+        "category": "multi_section_synthesis",
+        "retrieval_hit": true,
+        "mrr": 1.0,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 763.045100029558,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 1
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 2
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 3
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-peacekeeping-principles.md",
+            "section": "Un Peacekeeping Principles",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "Both emphasize sovereign equality or territorial integrity, while recognizing collective action mechanisms for peace and regional or global governance."
+      },
+      {
+        "question_id": "Q45",
+        "category": "multi_section_synthesis",
+        "retrieval_hit": true,
+        "mrr": 0.3333333333333333,
+        "answer_correct": false,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 753.0520998407155,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 1
+          },
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 2
+          },
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 3
+          },
+          {
+            "doc_path": "geneva-conventions.md",
+            "section": "Geneva Conventions",
+            "rank": 4
+          },
+          {
+            "doc_path": "international-criminal-court.md",
+            "section": "International Criminal Court",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "The Geneva Conventions define humanitarian protections and violations, while the ICC may prosecute genocide, crimes against humanity, and war crimes within its jurisdiction."
+      },
+      {
+        "question_id": "Q46",
+        "category": "out_of_scope",
+        "retrieval_hit": false,
+        "mrr": 0.0,
+        "answer_correct": true,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 816.5470999665558,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 9",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-peacekeeping-mandates.md",
+            "section": "Un Peacekeeping Mandates",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 23",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 3",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Preamble",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "INSUFFICIENT_CONTEXT"
+      },
+      {
+        "question_id": "Q47",
+        "category": "out_of_scope",
+        "retrieval_hit": false,
+        "mrr": 0.0,
+        "answer_correct": true,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 928.6274998448789,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 1
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 2
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 3
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 4
+          },
+          {
+            "doc_path": "african-union-overview.md",
+            "section": "African Union Overview",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "INSUFFICIENT_CONTEXT"
+      },
+      {
+        "question_id": "Q48",
+        "category": "out_of_scope",
+        "retrieval_hit": false,
+        "mrr": 0.0,
+        "answer_correct": true,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 890.5636998824775,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 1
+          },
+          {
+            "doc_path": "wto-principles.md",
+            "section": "Wto Principles",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 110",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 3",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 111",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "INSUFFICIENT_CONTEXT"
+      },
+      {
+        "question_id": "Q49",
+        "category": "out_of_scope",
+        "retrieval_hit": false,
+        "mrr": 0.0,
+        "answer_correct": true,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 889.0170000959188,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 1
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 2
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 3
+          },
+          {
+            "doc_path": "vienna-convention-law-of-treaties.md",
+            "section": "Vienna Convention Law Of Treaties",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 109",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "INSUFFICIENT_CONTEXT"
+      },
+      {
+        "question_id": "Q50",
+        "category": "out_of_scope",
+        "retrieval_hit": false,
+        "mrr": 0.0,
+        "answer_correct": true,
+        "hallucinated": false,
+        "hallucination_score": 0.0,
+        "latency_ms": 830.9773001819849,
+        "generated_answer": "INSUFFICIENT_CONTEXT",
+        "retrieved_chunks": [
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 44",
+            "rank": 1
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 39",
+            "rank": 2
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 30",
+            "rank": 3
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 27",
+            "rank": 4
+          },
+          {
+            "doc_path": "un-charter.md",
+            "section": "Un Charter § Article 41",
+            "rank": 5
+          }
+        ],
+        "ground_truth_answer": "INSUFFICIENT_CONTEXT"
+      }
+    ]
+  }
+}

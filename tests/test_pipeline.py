@@ -113,3 +113,9 @@ def test_gate_accepts_rerank_only_run() -> None:
         }],
     }
     assert not enforce_gate(report)
+
+
+def test_unanswerable_reference_accepts_exact_abstention() -> None:
+    from src.evaluation.metrics import answer_correct
+
+    assert answer_correct("INSUFFICIENT_CONTEXT", "INSUFFICIENT_CONTEXT", False) == 1.0

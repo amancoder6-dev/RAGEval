@@ -1,297 +1,773 @@
 [
   {
+    "method": "simple",
+    "question_id": "Q01",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The Purposes of the United Nations are: [un-charter.md § Un Charter § Article 1] n international organization to be known as the United Nations [un-charter.md § Un Charter § Preamble]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q08",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "WTO | Understanding the WTO - principles of the trading system [wto-principles.md § Wto Principles] The WTO agreements are lengthy and complex because they are legal texts covering a wide range of activities [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q09",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Most-favoured-nation (MFN): treating other people equally Under the WTO agreements, countries cannot normally discriminate between their trading partners [wto-principles.md § Wto Principles] This principle is known as most-favoured-nation [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q10",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "This principle of �national treatment� (giving [wto-principles.md § Wto Principles] National treatment: Treating foreigners and locals equally Imported [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q11",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "There are three basic principles that continue to set UN peacekeeping operations apart as a tool for maintaining international peace and security [un-peacekeeping-principles.md § Un Peacekeeping Principles] a peacekeeping operation should not condone actions by the parties that violate the undertakings of the peace process or the international norms and principles that a United Nations peacekeeping operation upholds [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q12",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "a peacekeeping operation should not condone actions by the parties that violate the undertakings of the peace process or the international norms and principles that a United Nations peacekeeping operation upholds [un-peacekeeping-principles.md § Un Peacekeeping Principles] The Charter of the United Nations [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q13",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "A Member of the United Nations against which preventive or enforcement action has been taken by the Security Council may be suspended from the exercise of the rights and privileges of membership by the General Assembly upon the recommendation of the Security Council [un-charter.md § Un Charter § Article 5] Any vote of the Security Council, whether for the election of judges or for the appointment of members of the conference envisaged in Article 12, shall be taken without any distinction between permanent and non-permanent members of the Security Council [international-court-of-justice.md § International Court Of Justice § Article 10]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q15",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Vienna Convention Law Of Treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties] Sinclair, The Vienna Convention on the Law of Treaties , 2nd ed [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q16",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The International Court of Justice established by the Charter of the United Nations as the principal judicial organ of the United Nations shall be constituted and shall function in ac [international-court-of-justice.md § International Court Of Justice] It shall function in accordance with the annexed Statute, which is based upon the Statute of the Permanent Court of International Justice and forms an integral part of the present Charter [un-charter.md § Un Charter § Article 92]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q18",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Promote and protect human and peoples’ rights in accordance with the African Charter on Human and Peoples’ Rights and other relevant human rights instruments; [african-union-overview.md § African Union Overview] Invite and encourage the full participation of the African Diaspora as an important part of our Continent, in the building of the African Union [african-union-overview.md § African Union Overview]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q19",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "the crimes were committed by a State Party national, or in the territory of a State Party, or in a State that has accepted the jurisdiction of the Court; or [international-criminal-court.md § International Criminal Court] As of 17 July 2018, a situation in which an act of aggression would appear to have occurred could be referred to the Court by the Security Cou [international-criminal-court.md § International Criminal Court]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q21",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "All Members shall refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any state, or in any other manner inconsistent with the Purposes of the United Nations [un-charter.md § Un Charter § Article 2] Members of the United Nations which have or assume responsibilities for the administration of territories whose peoples have not yet attained a full measure of self-government recognize the principle that the interests of the inhabitants of these territories are paramount, and accept as a sacred trust the obligation to promote to the utmost, within the system of international peace and security established by the present Charter, the well-being of the inhabitants of these territories, and, to th [un-charter.md § Un Charter § Article 73]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q22",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "Most-favoured-nation (MFN): treating other people equally Under the WTO agreements, countries cannot normally discriminate between their trading partners [wto-principles.md § Wto Principles] without discrimination � a country should not discriminate between its trading partners (giving them equally [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q23",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "In the WTO, when countries agree to open their markets for goods or services, they [wto-principles.md § Wto Principles] and locally-produced goods should be treated equally � at least after [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q24",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "There are three basic principles that continue to set UN peacekeeping operations apart as a tool for maintaining international peace and security [un-peacekeeping-principles.md § Un Peacekeeping Principles] a peacekeeping operation should not condone actions by the parties that violate the undertakings of the peace process or the international norms and principles that a United Nations peacekeeping operation upholds [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q26",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "Any Member of the United Nations may bring any dispute, or any situation of the nature referred to in Article 34, to the attention of the Security Council or of the General Assembly [un-charter.md § Un Charter § Article 35] A state which is not a Member of the United Nations may bring to the attention of the Security Council or of the General Assembly any dispute to which it is a party if it accepts in advance, for the purposes of the dispute, the obligations of pacific settlement provided in the present Charter [un-charter.md § Un Charter § Article 35]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q32",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The legal limits to the destruction of natural resources in non-international armed conflicts: Applying international humanitarian law [geneva-conventions.md § Geneva Conventions] The protection of the natural environment under international humanitarian law: The ICRC's 2020 Guidelines [geneva-conventions.md § Geneva Conventions]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q36",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The Security Council shall determine the existence of any threat to the peace, breach of the peace, or act of aggression and shall make recommendations, or decide what measures shall be taken in accordance with Articles 41 and 42, to maintain or restore international peace and security [un-charter.md § Un Charter § Article 39] All Members of the United Nations, in order to contribute to the maintenance of international peace and security, undertake to make available to the Security Council, on its call and in accordance with a special agreement or agreements, armed forces, assistance, and facilities, including rights of passage, necessary for the purpose of maintaining international peace and security [un-charter.md § Un Charter § Article 43]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q37",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The rules on non-discrimination � MFN and national treatment [wto-principles.md § Wto Principles] It suggests special treatment, but in the WTO it actually means non-discrimination [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q39",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "In certain volatile situations, the Security Council has given UN peacekeeping operations “robust” mandates authorizing them to “use all necessary means” to deter forceful attempts to disrupt the political process, protect civilians under imminent threat of physical attack, and/or assist the national authorities in maintaining law and order [un-peacekeeping-principles.md § Un Peacekeeping Principles] Robust peacekeeping involves the use of force at the tactical level with the authorization of the Security Council and consent of the host nation and/or the main parties to the conflict [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q40",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "authorize the United Nations to intervene in matters which are essentially within the domestic jurisdiction of any state or shall require the Members to submit such matters to settlement under the present Charter; but this principle shall not prejudice the application of enforcement measures under Chapter Vll [un-charter.md § Un Charter § Article 2]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q41",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Determining the applicable provisions and the appropriate jurisdiction in a relevant case may thus be rather complicated, and it should be noted that until now no case involving a treaty that allegedly conflicted with a peremptory norm of international law has been brought before the International Court of Justice [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties] the procedural provisions relate) in relations between them and the reserving States [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q42",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The 1949 Geneva Conventions and their Additional Protocols are international treaties that contain the most important rules limiting the barbarity of war [geneva-conventions.md § Geneva Conventions] The Geneva Conventions and their Additional Protocols are international treaties that contain the most important rules limiting the barbarity of war [geneva-conventions.md § Geneva Conventions]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q43",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Promote cooperation in all fields of human activity to raise the living standards of African peoples; [african-union-overview.md § African Union Overview] Invite and encourage the full participation of the African Diaspora as an important part of our Continent, in the building of the African Union [african-union-overview.md § African Union Overview]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q44",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The Constitutive Act of the African Union and the Protocol on Amendments to the Constitutive Act of the African Union lay out the aims of the AU which are: [african-union-overview.md § African Union Overview] Invite and encourage the full participation of the African Diaspora as an important part of our Continent, in the building of the African Union [african-union-overview.md § African Union Overview]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q45",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The Geneva Conventions and their Commentaries [geneva-conventions.md § Geneva Conventions] The 1949 Geneva Conventions and their Additional Protocols are international treaties that contain the most important rules limiting the barbarity of war [geneva-conventions.md § Geneva Conventions]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q46",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q47",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q48",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q49",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q50",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q01",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The Purposes of the United Nations are: [un-charter.md § Un Charter § Article 1] All Members shall refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any state, or in any other manner inconsistent with the Purposes of the United Nations [un-charter.md § Un Charter § Article 2]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q08",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "cover all three main areas of trade handled by the WTO [wto-principles.md § Wto Principles] WTO | Understanding the WTO - principles of the trading system [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q09",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Most-favoured-nation (MFN): treating other people equally Under the WTO agreements, countries cannot normally discriminate between their trading partners [wto-principles.md § Wto Principles] Most-favoured nation (MFN) status did not always mean equal treatment [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q10",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "This principle of �national treatment� (giving [wto-principles.md § Wto Principles] It suggests special treatment, but in the WTO it actually means non-discrimination [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q11",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "There are three basic principles that continue to set UN peacekeeping operations apart as a tool for maintaining international peace and security [un-peacekeeping-principles.md § Un Peacekeeping Principles] UN Peacekeeping Operations: Principles and Guidelines - “Capstone Doctrine” [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q13",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "Any vote of the Security Council, whether for the election of judges or for the appointment of members of the conference envisaged in Article 12, shall be taken without any distinction between permanent and non-permanent members of the Security Council [international-court-of-justice.md § International Court Of Justice § Article 10] Each member of the Security Council shall have one representative [un-charter.md § Un Charter § Article 23]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q15",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Vienna Convention Law Of Treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties] Vienna Convention on the Law of Treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q16",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The International Court of Justice established by the Charter of the United Nations as the principal judicial organ of the United Nations shall be constituted and shall function in accordance with the provisions of the present Statute [international-court-of-justice.md § International Court Of Justice] It shall function in accordance with the annexed Statute, which is based upon the Statute of the Permanent Court of International Justice and forms an integral part of the present Charter [un-charter.md § Un Charter § Article 92]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q17",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "On 9.9.1999, the Heads of State and Government of the Organisation of African Unity (OAU) issued the Sirte Declaration calling for the establishment of an African Union, with a view, to accelerating the process of integration in the continent to enable Africa to play its rightful role in the global economy while addressing multifaceted social, economic and political problems compounded as they were by certain negative aspects of globalisation [african-union-overview.md § African Union Overview] The launch of the African Union: [african-union-overview.md § African Union Overview]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q18",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "On 9.9.1999, the Heads of State and Government of the Organisation of African Unity (OAU) issued the Sirte Declaration calling for the establishment of an African Union, with a view, to accelerating the process of integration in the continent to enable Africa to play its rightful role in the global economy while addressing multifaceted social, economic and political problems compounded as they were by certain negative aspects of globalisation [african-union-overview.md § African Union Overview] The launch of the African Union: [african-union-overview.md § African Union Overview]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q19",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "As an international court, the ICC's legal process may function differently from that in your national jurisdiction [international-criminal-court.md § International Criminal Court] International Court Of Justice § Article 36 [international-court-of-justice.md § International Court Of Justice § Article 36]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q21",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "All Members shall refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any state, or in any other manner inconsistent with the Purposes of the United Nations [un-charter.md § Un Charter § Article 2] All Members shall give the United Nations every assistance in any action it takes in accordance with the present Charter, and shall refrain from giving assistance to any state against which the United Nations is taking preventive or enforcement action [un-charter.md § Un Charter § Article 2]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q23",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "At first these focused on lowering tariffs (customs duties) on imported goods [wto-principles.md § Wto Principles] WTO | Understanding the WTO - principles of the trading system [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q24",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "There are three basic principles that continue to set UN peacekeeping operations apart as a tool for maintaining international peace and security [un-peacekeeping-principles.md § Un Peacekeeping Principles] UN Peacekeeping Operations: Principles and Guidelines - “Capstone Doctrine” [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q25",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "How has the mission contributed to peace and stability, what challenges has it faced in implementing its mandate, and… UN Peacekeeping is UNiTEing to end violence against women by ensuring justice, protecting survivors and ending impunity [un-peacekeeping-mandates.md § Un Peacekeeping Mandates] A UN peacekeeping operation should only use force as a measure of last resort [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q26",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "he United Nations Security Council (UNSC) pursuant to a resolution adopted under chapter VII of the UN charter [international-criminal-court.md § International Criminal Court] A Member of the United Nations against which preventive or enforcement action has been taken by the Security Council may be suspended from the exercise of the rights and privileges of membership by the General Assembly upon the recommendation of the Security Council [un-charter.md § Un Charter § Article 5]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q32",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The legal limits to the destruction of natural resources in non-international armed conflicts: Applying international humanitarian law [geneva-conventions.md § Geneva Conventions] The protection of the natural environment under international humanitarian law: The ICRC's 2020 Guidelines [geneva-conventions.md § Geneva Conventions]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q36",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The Security Council shall determine the existence of any threat to the peace, breach of the peace, or act of aggression and shall make recommendations, or decide what measures shall be taken in accordance with Articles 41 and 42, to maintain or restore international peace and security [un-charter.md § Un Charter § Article 39] All Members of the United Nations, in order to contribute to the maintenance of international peace and security, undertake to make available to the Security Council, on its call and in accordance with a special agreement or agreements, armed forces, assistance, and facilities, including rights of passage, necessary for the purpose of maintaining international peace and security [un-charter.md § Un Charter § Article 43]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q37",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "It suggests special treatment, but in the WTO it actually means non-discrimination [wto-principles.md § Wto Principles] The rules on non-discrimination � MFN and national treatment [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q39",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "In certain volatile situations, the Security Council has given UN peacekeeping operations “robust” mandates authorizing them to “use all necessary means” to deter forceful attempts to disrupt the political process, protect civilians under imminent threat of physical attack, and/or assist the national authorities in maintaining law and order [un-peacekeeping-principles.md § Un Peacekeeping Principles] Robust peacekeeping involves the use of force at the tactical level with the authorization of the Security Council and consent of the host nation and/or the main parties to the conflict [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q40",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Nothing contained in the present Charter shall authorize the United Nations to intervene in matters which are essentially within the domestic jurisdiction of any state or shall require the Members to submit such matters to settlement under the present Charter; but this principle shall not prejudice the application of enforcement mea [un-charter.md § Un Charter § Article 2] When a situation is not within the Court’s jurisdiction, the United Nations Security Council can refer the situation to the ICC granting it jurisdiction [international-criminal-court.md § International Criminal Court]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q41",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Law of International Relations [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties] The Court’s opinion, together with the relatively high number of parties to the Convention, suggests that the instrument states the current general international law of treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q42",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The Geneva Conventions and their Additional Protocols are at the core of international humanitarian law , the body of international law that regulates the conduct of armed conflict [geneva-conventions.md § Geneva Conventions] The 1949 Geneva Conventions and their Additional Protocols are international treaties that contain the most important rules limiting the barbarity of war [geneva-conventions.md § Geneva Conventions]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q44",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The Constitutive Act of the African Union and the Protocol on Amendments to the Constitutive Act of the African Union lay out the aims of the AU which are: [african-union-overview.md § African Union Overview] The African Union (AU) is a continental body consisting of the 55 member states that make up the countries of the African Continent [african-union-overview.md § African Union Overview]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q45",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Third, war crimes which are grave breaches of the Geneva conventions in the context of armed conflict a [international-criminal-court.md § International Criminal Court] Finally, the fourth crime falling within the ICC's jurisdiction is the crime of aggression [international-criminal-court.md § International Criminal Court]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q46",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q47",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q48",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q49",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q50",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q01",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The Purposes of the United Nations are: [un-charter.md § Un Charter § Article 1] The General Assembly shall elect ten other Members of the United Nations to be non-permanent members of the Security Council, due regard being specially paid, in the first instance to the contribution of Members of the United Nations to the maintenance of international peace and security and to the other purposes of the Organization, and also to equitable geographical distribution [un-charter.md § Un Charter § Article 23]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q08",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "cover all three main areas of trade handled by the WTO [wto-principles.md § Wto Principles] WTO | Understanding the WTO - principles of the trading system [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q09",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Most-favoured-nation (MFN): treating other people equally Under the WTO agreements, countries cannot normally discriminate between their trading partners [wto-principles.md § Wto Principles] Most-favoured nation (MFN) status did not always mean equal treatment [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q10",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "This principle of �national treatment� (giving [wto-principles.md § Wto Principles] National treatment: Treating foreigners and locals equally Imported [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q11",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "There are three basic principles that continue to set UN peacekeeping operations apart as a tool for maintaining international peace and security [un-peacekeeping-principles.md § Un Peacekeeping Principles] UN Peacekeeping Operations: Principles and Guidelines - “Capstone Doctrine” [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q12",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Just as a good referee is impartial, but will penalize infractions, so a peacekeeping operation should not condone actions by the parties that violate the undertakings of the peace process or the international norms and principles that a United Nations peacekeeping operation upholds [un-peacekeeping-principles.md § Un Peacekeeping Principles] Although on the ground they may sometimes appear similar, robust peacekeeping should not be confused with peace enforcement, as envisaged under Chapter VII of the United Nations Charter [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q13",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "Any vote of the Security Council, whether for the election of judges or for the appointment of members of the conference envisaged in Article 12, shall be taken without any distinction between permanent and non-permanent members of the Security Council [international-court-of-justice.md § International Court Of Justice § Article 10] The Republic of China, France, the Union of Soviet Socialist Republics, the United Kingdom of Great Britain and Northern Ireland, and the United States of America shall be permanent members of the Security Council [un-charter.md § Un Charter § Article 23]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q15",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Vienna Convention Law Of Treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties] Vienna Convention on the Law of Treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q16",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "It shall function in accordance with the annexed Statute, which is based upon the Statute of the Permanent Court of International Justice and forms an integral part of the present Charter [un-charter.md § Un Charter § Article 92] The International Court of Justice established by the Charter of the United Nations as the principal judicial organ of the United Nations shall be constituted and shall function in accordance with the provisions of the present Statute [international-court-of-justice.md § International Court Of Justice]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q18",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The Constitutive Act of the African Union and the Protocol on Amendments to the Constitutive Act of the African Union lay out the aims of the AU which are: [african-union-overview.md § African Union Overview] Promote and defend African common positions on issues of interest to the continent and its peoples; [african-union-overview.md § African Union Overview]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q19",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The Rome Statute established three separate bodies: The Assembly of States Parties, the International Criminal Court, which comprises four separate organs, and the Trust Fund for Victims [international-criminal-court.md § International Criminal Court] As an international court, the ICC's legal process may function differently from that in your national jurisdiction [international-criminal-court.md § International Criminal Court]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q21",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "All Members shall refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any state, or in any other manner inconsistent with the Purposes of the United Nations [un-charter.md § Un Charter § Article 2] All Members shall give the United Nations every assistance in any action it takes in accordance with the present Charter, and shall refrain from giving assistance to any state against which the United Nations is taking preventive or enforcement action [un-charter.md § Un Charter § Article 2]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q24",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "There are three basic principles that continue to set UN peacekeeping operations apart as a tool for maintaining international peace and security [un-peacekeeping-principles.md § Un Peacekeeping Principles] UN Peacekeeping Operations: Principles and Guidelines - “Capstone Doctrine” [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q25",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "How has the mission contributed to peace and stability, what challenges has it faced in implementing its mandate, and… UN Peacekeeping is UNiTEing to end violence against women by ensuring justice, protecting survivors and ending impunity [un-peacekeeping-mandates.md § Un Peacekeeping Mandates] A UN peacekeeping operation should only use force as a measure of last resort [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q26",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "he United Nations Security Council (UNSC) pursuant to a resolution adopted under chapter VII of the UN charter [international-criminal-court.md § International Criminal Court] The Republic of China, France, the Union of Soviet Socialist Republics, the United Kingdom of Great Britain and Northern Ireland, and the United States of America shall be permanent members of the Security Council [un-charter.md § Un Charter § Article 23]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q36",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The Security Council shall determine the existence of any threat to the peace, breach of the peace, or act of aggression and shall make recommendations, or decide what measures shall be taken in accordance with Articles 41 and 42, to maintain or restore international peace and security [un-charter.md § Un Charter § Article 39] UN Peacekeeping missions are one of the international community’s most powerful tools for maintaining global peace and security [un-peacekeeping-mandates.md § Un Peacekeeping Mandates]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q37",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "It suggests special treatment, but in the WTO it actually means non-discrimination [wto-principles.md § Wto Principles] The rules on non-discrimination � MFN and national treatment [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q39",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "In certain volatile situations, the Security Council has given UN peacekeeping operations “robust” mandates authorizing them to “use all necessary means” to deter forceful attempts to disrupt the political process, protect civilians under imminent threat of physical attack, and/or assist the national authorities in maintaining law and order [un-peacekeeping-principles.md § Un Peacekeeping Principles] Robust peacekeeping involves the use of force at the tactical level with the authorization of the Security Council and consent of the host nation and/or the main parties to the conflict [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q41",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Law of International Relations [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties] The Court’s opinion, together with the relatively high number of parties to the Convention, suggests that the instrument states the current general international law of treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q42",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The Geneva Conventions and their Additional Protocols are at the core of international humanitarian law , the body of international law that regulates the conduct of armed conflict [geneva-conventions.md § Geneva Conventions] The Geneva Conventions and their Additional Protocols are international treaties that contain the most important rules limiting the barbarity of war [geneva-conventions.md § Geneva Conventions]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q44",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The Constitutive Act of the African Union and the Protocol on Amendments to the Constitutive Act of the African Union lay out the aims of the AU which are: [african-union-overview.md § African Union Overview] The African Union (AU) is a continental body consisting of the 55 member states that make up the countries of the African Continent [african-union-overview.md § African Union Overview]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q45",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Third, war crimes which are grave breaches of the Geneva conventions in the context of armed conflict a [international-criminal-court.md § International Criminal Court] The Geneva Conventions and their Additional Protocols are at the core of international humanitarian law , the body of international law that regulates the conduct of armed conflict [geneva-conventions.md § Geneva Conventions]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q46",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q47",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q48",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q49",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q50",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
     "method": "rerank",
     "question_id": "Q01",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q03",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q04",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q05",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q06",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q07",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "The Purposes of the United Nations are: [un-charter.md § Un Charter § Article 1] All Members shall refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any state, or in any other manner inconsistent with the Purposes of the United Nations [un-charter.md § Un Charter § Article 2]"
   },
   {
     "method": "rerank",
     "question_id": "Q08",
     "wrong_chunk_retrieved": true,
     "right_chunk_retrieved_but_generation_failed": false,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "cover all three main areas of trade handled by the WTO [wto-principles.md § Wto Principles] WTO | Understanding the WTO - principles of the trading system [wto-principles.md § Wto Principles]"
   },
   {
     "method": "rerank",
     "question_id": "Q09",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "Most-favoured-nation (MFN): treating other people equally Under the WTO agreements, countries cannot normally discriminate between their trading partners [wto-principles.md § Wto Principles] Most-favoured nation (MFN) status did not always mean equal treatment [wto-principles.md § Wto Principles]"
   },
   {
     "method": "rerank",
     "question_id": "Q10",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "This principle of �national treatment� (giving [wto-principles.md § Wto Principles] National treatment: Treating foreigners and locals equally Imported [wto-principles.md § Wto Principles]"
   },
   {
     "method": "rerank",
     "question_id": "Q11",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "There are three basic principles that continue to set UN peacekeeping operations apart as a tool for maintaining international peace and security [un-peacekeeping-principles.md § Un Peacekeeping Principles] UN Peacekeeping Operations: Principles and Guidelines - “Capstone Doctrine” [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q12",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Just as a good referee is impartial, but will penalize infractions, so a peacekeeping operation should not condone actions by the parties that violate the undertakings of the peace process or the international norms and principles that a United Nations peacekeeping operation upholds [un-peacekeeping-principles.md § Un Peacekeeping Principles] Although on the ground they may sometimes appear similar, robust peacekeeping should not be confused with peace enforcement, as envisaged under Chapter VII of the United Nations Charter [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
   },
   {
     "method": "rerank",
     "question_id": "Q13",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q14",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "Any vote of the Security Council, whether for the election of judges or for the appointment of members of the conference envisaged in Article 12, shall be taken without any distinction between permanent and non-permanent members of the Security Council [international-court-of-justice.md § International Court Of Justice § Article 10] The Republic of China, France, the Union of Soviet Socialist Republics, the United Kingdom of Great Britain and Northern Ireland, and the United States of America shall be permanent members of the Security Council [un-charter.md § Un Charter § Article 23]"
   },
   {
     "method": "rerank",
     "question_id": "Q15",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "Vienna Convention Law Of Treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties] Vienna Convention on the Law of Treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
   },
   {
     "method": "rerank",
     "question_id": "Q16",
     "wrong_chunk_retrieved": true,
     "right_chunk_retrieved_but_generation_failed": false,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q17",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "It shall function in accordance with the annexed Statute, which is based upon the Statute of the Permanent Court of International Justice and forms an integral part of the present Charter [un-charter.md § Un Charter § Article 92] The International Court of Justice shall be the principal judicial organ of the United Nations [un-charter.md § Un Charter § Article 92]"
   },
   {
     "method": "rerank",
     "question_id": "Q18",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "The Constitutive Act of the African Union and the Protocol on Amendments to the Constitutive Act of the African Union lay out the aims of the AU which are: [african-union-overview.md § African Union Overview] Promote and defend African common positions on issues of interest to the continent and its peoples; [african-union-overview.md § African Union Overview]"
   },
   {
     "method": "rerank",
     "question_id": "Q19",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q20",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "International Court Of Justice § Article 36 [international-court-of-justice.md § International Court Of Justice § Article 36] International Court Of Justice § Article 48 [international-court-of-justice.md § International Court Of Justice § Article 48]"
   },
   {
     "method": "rerank",
     "question_id": "Q21",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q23",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "All Members shall refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any state, or in any other manner inconsistent with the Purposes of the United Nations [un-charter.md § Un Charter § Article 2] All Members shall give the United Nations every assistance in any action it takes in accordance with the present Charter, and shall refrain from giving assistance to any state against which the United Nations is taking preventive or enforcement action [un-charter.md § Un Charter § Article 2]"
   },
   {
     "method": "rerank",
     "question_id": "Q24",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "There are three basic principles that continue to set UN peacekeeping operations apart as a tool for maintaining international peace and security [un-peacekeeping-principles.md § Un Peacekeeping Principles] UN Peacekeeping Operations: Principles and Guidelines - “Capstone Doctrine” [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
   },
   {
     "method": "rerank",
     "question_id": "Q25",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "How has the mission contributed to peace and stability, what challenges has it faced in implementing its mandate, and… UN Peacekeeping is UNiTEing to end violence against women by ensuring justice, protecting survivors and ending impunity [un-peacekeeping-mandates.md § Un Peacekeeping Mandates] Non-use of force except in self-defence and defence of the mandate [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
   },
   {
     "method": "rerank",
     "question_id": "Q26",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q27",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q28",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q29",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q30",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q31",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q32",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q33",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q34",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q35",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "he United Nations Security Council (UNSC) pursuant to a resolution adopted under chapter VII of the UN charter [international-criminal-court.md § International Criminal Court] The Republic of China, France, the Union of Soviet Socialist Republics, the United Kingdom of Great Britain and Northern Ireland, and the United States of America shall be permanent members of the Security Council [un-charter.md § Un Charter § Article 23]"
   },
   {
     "method": "rerank",
     "question_id": "Q36",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "The Security Council shall determine the existence of any threat to the peace, breach of the peace, or act of aggression and shall make recommendations, or decide what measures shall be taken in accordance with Articles 41 and 42, to maintain or restore international peace and security [un-charter.md § Un Charter § Article 39] All Members of the United Nations, in order to contribute to the maintenance of international peace and security, undertake to make available to the Security Council, on its call and in accordance with a special agreement or agreements, armed forces, assistance, and facilities, including rights of passage, necessary for the purpose of maintaining international peace and security [un-charter.md § Un Charter § Article 43]"
   },
   {
     "method": "rerank",
     "question_id": "Q37",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q38",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "The rules on non-discrimination � MFN and national treatment [wto-principles.md § Wto Principles] Most-favoured-nation (MFN): treating other people equally Under the WTO agreements, countries cannot normally discriminate between their trading partners [wto-principles.md § Wto Principles]"
   },
   {
     "method": "rerank",
     "question_id": "Q39",
-    "wrong_chunk_retrieved": true,
-    "right_chunk_retrieved_but_generation_failed": false,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q40",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "In certain volatile situations, the Security Council has given UN peacekeeping operations “robust” mandates authorizing them to “use all necessary means” to deter forceful attempts to disrupt the political process, protect civilians under imminent threat of physical attack, and/or assist the national authorities in maintaining law and order [un-peacekeeping-principles.md § Un Peacekeeping Principles] Robust peacekeeping involves the use of force at the tactical level with the authorization of the Security Council and consent of the host nation and/or the main parties to the conflict [un-peacekeeping-principles.md § Un Peacekeeping Principles]"
   },
   {
     "method": "rerank",
     "question_id": "Q41",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "Law of International Relations [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties] The Court’s opinion, together with the relatively high number of parties to the Convention, suggests that the instrument states the current general international law of treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
   },
   {
     "method": "rerank",
     "question_id": "Q42",
     "wrong_chunk_retrieved": true,
     "right_chunk_retrieved_but_generation_failed": false,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
-  },
-  {
-    "method": "rerank",
-    "question_id": "Q43",
-    "wrong_chunk_retrieved": false,
-    "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "The Geneva Conventions and their Additional Protocols are at the core of international humanitarian law , the body of international law that regulates the conduct of armed conflict [geneva-conventions.md § Geneva Conventions] The Geneva Conventions and their Additional Protocols are international treaties that contain the most important rules limiting the barbarity of war [geneva-conventions.md § Geneva Conventions]"
   },
   {
     "method": "rerank",
     "question_id": "Q44",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "The Constitutive Act of the African Union and the Protocol on Amendments to the Constitutive Act of the African Union lay out the aims of the AU which are: [african-union-overview.md § African Union Overview] The African Union (AU) is a continental body consisting of the 55 member states that make up the countries of the African Continent [african-union-overview.md § African Union Overview]"
   },
   {
     "method": "rerank",
     "question_id": "Q45",
     "wrong_chunk_retrieved": false,
     "right_chunk_retrieved_but_generation_failed": true,
-    "generated_answer": "INSUFFICIENT_CONTEXT"
+    "generated_answer": "Third, war crimes which are grave breaches of the Geneva conventions in the context of armed conflict a [international-criminal-court.md § International Criminal Court] They are an essential tool for practitioners, reaffirming the continued relevance of the Conventions, generating respect for them and strengthening protection for people affected by armed conflict [geneva-conventions.md § Geneva Conventions]"
   },
   {
     "method": "rerank",
