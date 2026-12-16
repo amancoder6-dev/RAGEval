@@ -19,15 +19,31 @@ def load_markdown_docs(raw_docs: str | Path) -> list[dict[str, str]]:
     for path in sorted(root.rglob("*.md")):
         text = path.read_text(encoding="utf-8")
         current = "Introduction"
+        hierarchy: list[str] = []
         buffer: list[str] = []
         sections: list[tuple[str, str]] = []
         for line in text.splitlines():
             heading = re.match(r"^#{1,6}\s+(.*)$", line)
-            if heading:
+            plain_heading = re.match(
+                r"^(Preamble|Chapter [IVX]+: .+|Article \d+[a-z]?|COMPOSITION|FUNCTIONS AND POWERS|VOTING|PROCEDURE)$",
+                line.strip(),
+                re.IGNORECASE,
+            )
+            is_heading = heading or plain_heading
+            if is_heading:
                 if buffer:
                     sections.append((current, "\n".join(buffer).strip()))
                     buffer = []
-                current = heading.group(1).strip()
+                if heading:
+                    level = len(line) - len(line.lstrip("#"))
+                    heading_text = heading.group(1).strip()
+                else:
+                    level = 2
+                    heading_text = line.strip()
+                if level <= len(hierarchy):
+                    hierarchy = hierarchy[:level - 1]
+                hierarchy.append(heading_text)
+                current = " § ".join(hierarchy)
             else:
                 buffer.append(line)
         if buffer:

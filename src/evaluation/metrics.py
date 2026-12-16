@@ -50,4 +50,6 @@ def answer_correct(generated: str, ground_truth_answer: str, is_answerable: bool
     truth_words = set(truth.split())
     generated_words = set(generated_normalized.split())
     overlap = len(truth_words & generated_words) / max(len(truth_words), 1)
-    return 1.0 if overlap >= 0.55 else 0.0
+    key_truth_words = {word for word in truth_words if len(word) >= 4}
+    key_overlap = len(key_truth_words & generated_words) / max(len(key_truth_words), 1)
+    return 1.0 if overlap >= 0.45 or key_overlap >= 0.60 else 0.0

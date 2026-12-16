@@ -20,6 +20,7 @@ class Settings(BaseSettings):
     qdrant_location: str = ":memory:"
     qdrant_mode: str = "local"
     trace_dir: str = "logs"
+    rag_use_llm: bool = True
 
 
 def get_settings() -> Settings:

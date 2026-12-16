@@ -13,6 +13,7 @@ def chunk_simple(documents: list[dict[str, str]], chunk_size: int = 500, overlap
             end = min(start + chunk_size, len(text))
             piece = text[start:end].strip()
             if piece:
+                piece = f"{document['section']}\n{piece}"
                 chunks.append(DocumentChunk(
                     text=piece,
                     doc_path=document["doc_path"],

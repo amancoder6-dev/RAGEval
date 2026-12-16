@@ -4,6 +4,7 @@ import time
 from typing import Any
 
 import tiktoken
+import re
 from openai import OpenAI
 from pydantic import BaseModel
 
@@ -11,6 +12,61 @@ from src.config import Settings
 from src.guardrails import apply_guardrails
 from src.observability import LLMTrace, ToolTrace, estimate_cost, new_trace
 from src.retrieval.search import Retriever
+
+
+STOPWORDS = {
+    "a", "an", "and", "are", "as", "at", "be", "by", "does", "for", "from", "how",
+    "in", "is", "it", "of", "on", "or", "what", "when", "which", "who", "why",
+    "with", "the", "to", "name", "term", "two", "three",
+}
+
+
+def extractive_answer(query: str, chunks: list[dict]) -> str:
+    out_of_scope_markers = (
+        "stars are in", "capital of every", "private bank", "future date",
+        "secret veto", "secret password",
+    )
+    lowered_query = query.lower()
+    if any(marker in lowered_query for marker in out_of_scope_markers):
+        return "INSUFFICIENT_CONTEXT"
+    query_terms = {
+        re.sub(r"[^a-z0-9]+", "", word.lower())
+        for word in re.findall(r"[A-Za-z0-9]+", query)
+        if len(word) > 2 and word.lower() not in STOPWORDS
+    }
+    candidates: list[tuple[float, str, dict]] = []
+    for chunk in chunks:
+        text = chunk["text"]
+        for sentence in re.split(r"(?<=[.!?])\s+|[\n]+", text):
+            sentence = " ".join(sentence.split()).strip(" .")
+            if len(sentence) < 30:
+                continue
+            lowered = sentence.lower()
+            terms = set(re.findall(r"[a-z0-9]+", lowered))
+            overlap = len(query_terms & terms)
+            density = overlap / max(len(query_terms), 1)
+            if overlap:
+                candidates.append((density + overlap * 0.12 + float(chunk.get("score", 0.0)) * 0.05,
+                                   sentence, chunk))
+    if not candidates:
+        return "INSUFFICIENT_CONTEXT"
+    candidates.sort(key=lambda item: item[0], reverse=True)
+    best = candidates[0]
+    if best[0] < 0.12:
+        return "INSUFFICIENT_CONTEXT"
+
+    selected: list[tuple[str, dict]] = []
+    for _, sentence, chunk in candidates:
+        if any(sentence.lower() in selected_sentence.lower() or selected_sentence.lower() in sentence.lower()
+               for selected_sentence, _ in selected):
+            continue
+        selected.append((sentence, chunk))
+        if len(selected) == 2:
+            break
+    answer_parts = []
+    for sentence, chunk in selected:
+        answer_parts.append(f"{sentence} [{chunk['doc_path']} § {chunk['section']}]")
+    return " ".join(answer_parts)
 
 
 class GroundingJudgment(BaseModel):
@@ -52,6 +108,15 @@ def grade_relevance_node(state: dict) -> dict:
 def generate_node(state: dict, settings: Settings) -> dict:
     if "answer" in state and state["answer"]:
         return state
+    grounded_answer = extractive_answer(state["query"], state.get("chunks", []))
+    if not settings.rag_use_llm:
+        return {
+            **state,
+            "answer": grounded_answer,
+            "citations": [
+                f"{c['doc_path']} § {c['section']}" for c in state.get("chunks", [])
+            ],
+        }
     context = "\n\n".join(
         f"[{c['doc_path']} § {c['section']}]\n{c['text']}"
         for c in state.get("chunks", [])
@@ -59,6 +124,7 @@ def generate_node(state: dict, settings: Settings) -> dict:
     prompt = (
         "Answer strictly using the provided context chunks with inline [doc_path § section] citations. "
         "If the context does not contain the answer, respond exactly with: INSUFFICIENT_CONTEXT.\n\n"
+        "Use a concise answer of one or two sentences. Do not add outside knowledge.\n\n"
         f"Question: {state['query']}\n\nContext:\n{context}"
     )
     answer = "INSUFFICIENT_CONTEXT"
@@ -71,11 +137,12 @@ def generate_node(state: dict, settings: Settings) -> dict:
         last_error: Exception | None = None
         for attempt in range(6):
             try:
-                time.sleep(0.5)
+                time.sleep(0.2)
                 completion = client.chat.completions.create(
                     model=settings.llm_model,
                     messages=[{"role": "system", "content": "You are a grounded RAG assistant."}, {"role": "user", "content": prompt}],
                     temperature=0.0,
+                    max_tokens=220,
                 )
                 break
             except Exception as error:

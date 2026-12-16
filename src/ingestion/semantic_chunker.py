@@ -22,7 +22,7 @@ def chunk_semantic(
 ) -> list[DocumentChunk]:
     chunks: list[DocumentChunk] = []
     for document_index, document in enumerate(documents):
-        sentences = split_sentences(document["text"])
+        sentences = split_sentences(f"{document['section']}. {document['text']}")
         if not sentences:
             continue
         embeddings = embedding_model.encode(sentences, normalize_embeddings=True, show_progress_bar=False)

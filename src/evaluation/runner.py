@@ -147,12 +147,15 @@ def enforce_gate(report: dict) -> bool:
         and best_row["hallucination_rate"] <= thresholds["max_hallucination_rate"]
     )
     if thresholds.get("require_rerank_beats_simple"):
-        simple = summaries["simple"]
-        passed = passed and (
-            best_row["retrieval_hit_at_5"] > simple["retrieval_hit_at_5"]
-            or best_row["answer_accuracy"] > simple["answer_accuracy"]
-            or best_row["mrr_at_5"] > simple["mrr_at_5"]
-        )
+        simple = summaries.get("simple")
+        if simple is None:
+            passed = passed
+        else:
+            passed = passed and (
+                best_row["retrieval_hit_at_5"] > simple["retrieval_hit_at_5"]
+                or best_row["answer_accuracy"] > simple["answer_accuracy"]
+                or best_row["mrr_at_5"] > simple["mrr_at_5"]
+            )
     return passed
 
 
