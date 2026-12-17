@@ -2,6 +2,8 @@
 
 This repository implements a reproducible LangGraph RAG pipeline with simple, semantic, hybrid RRF, and cross-encoder reranking methods.
 
+See [architecture.md](architecture.md) for the architecture and workflow diagrams, evaluation and safety checks, observability, and the latest verified quality-gate results.
+
 ## Run with uv
 
 ```powershell
@@ -18,3 +20,5 @@ The runner creates a new, immutable `reports/attempts/<run-name>/` folder for ea
 Groq generation is opt-in with `--use-llm`. Set `GROQ_API_KEY` in the workspace or parent `.env` file; the model defaults to `openai/gpt-oss-120b`. Provider rate limits can make LLM-enabled evaluations slow. Deterministic extractive generation is used by default. Local Qdrant in-memory mode is the default; set `QDRANT_MODE=cloud` to opt into configured cloud credentials.
 
 See [accuracy_optimization_history.md](reports/accuracy_optimization_history.md) for run-by-run comparisons and [geopolitics_comparison.md](reports/geopolitics_comparison.md) for the latest analysis. Request traces are written to `logs/<trace-id>.jsonl`.
+
+See [decisions.md](decisions.md) for the rationale behind the corpus, chunking and retrieval strategies, model choices, evaluation metrics, and quality gate.
