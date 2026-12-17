@@ -24,3 +24,5 @@ See [accuracy_optimization_history.md](reports/accuracy_optimization_history.md)
 See [decisions.md](decisions.md) for the rationale behind the corpus, chunking and retrieval strategies, model choices, evaluation metrics, and quality gate.
 
 See [project_technical_report.md](reports/project_technical_report.md) for the full implementation walkthrough, method comparison, attempt-by-attempt experiment history, threshold analysis, and limitations.
+
+See [recruiter_project_guide.md](reports/recruiter_project_guide.md) for the recruiter-friendly end-to-end guide, experiment rationales, and line-numbered code walkthrough.
