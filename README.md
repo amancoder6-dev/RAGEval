@@ -22,3 +22,5 @@ Groq generation is opt-in with `--use-llm`. Set `GROQ_API_KEY` in the workspace 
 See [accuracy_optimization_history.md](reports/accuracy_optimization_history.md) for run-by-run comparisons and [geopolitics_comparison.md](reports/geopolitics_comparison.md) for the latest analysis. Request traces are written to `logs/<trace-id>.jsonl`.
 
 See [decisions.md](decisions.md) for the rationale behind the corpus, chunking and retrieval strategies, model choices, evaluation metrics, and quality gate.
+
+See [project_technical_report.md](reports/project_technical_report.md) for the full implementation walkthrough, method comparison, attempt-by-attempt experiment history, threshold analysis, and limitations.
