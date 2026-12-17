@@ -4,48 +4,48 @@
   "files": {
     "un-charter.md": {
       "source_url": "https://www.un.org/en/about-us/un-charter/full-text",
-      "sha256": "12bb2a5d7a14d2ce2a7efab752f28708f4499c37c9d7762241814289033075ae",
-      "characters": 60654
+      "sha256": "c372a11081f71b64dff28d2c3714fa5165a876ec35a80894763713aa8b992888",
+      "characters": 61269
     },
     "wto-principles.md": {
       "source_url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact2_e.htm",
-      "sha256": "221e8c5d8a0eb7a90f38d4e440745c0824824b23c41554264c155ae3390981b9",
-      "characters": 12021
+      "sha256": "f3728d11d50d48b6035a8ba81a34b99a894741b42bb39ff9be7179575a97cbec",
+      "characters": 12768
     },
     "un-peacekeeping-principles.md": {
       "source_url": "https://peacekeeping.un.org/en/principles-of-peacekeeping",
-      "sha256": "1e865df7473afa6940165adfe691c770da5c7da1002096b154155c3e0af35c17",
-      "characters": 5335
+      "sha256": "199fd53641aae909810bbeacdb18f15c1e8672b2a3a65f8b4fb6202720c5f77e",
+      "characters": 5575
     },
     "un-peacekeeping-mandates.md": {
       "source_url": "https://peacekeeping.un.org/en/peacekeeping",
-      "sha256": "78a4c14a8a66f22bdfd5a68292a0caf76c3ed6b6db6fabf1cadab20468d3c391",
-      "characters": 3768
+      "sha256": "ccb5167c09835baf551128d97f05b268892f9fe0c6bfd49f29e384038ecf4392",
+      "characters": 3931
     },
     "vienna-convention-law-of-treaties.md": {
       "source_url": "https://legal.un.org/avl/ha/vclt/vclt.html",
-      "sha256": "a95b0d1b7d8ac29433f9021dcc6e974ed61d5438aa5d946e6896b3aa34ebcd3a",
-      "characters": 34590
+      "sha256": "019c9d0236b5590906155781280e07789d5525891e4ac734e0e5f2b0d4f6981b",
+      "characters": 34666
     },
     "international-court-of-justice.md": {
       "source_url": "https://www.icj-cij.org/statute",
-      "sha256": "6d1c60a309e771ce4cdd21029b83ac0311ba0c3f3024e89218e8360a9ae6c165",
-      "characters": 29749
+      "sha256": "d0c99e3fb8b1ab91867cbacc5e928c71296e8eb04c5f608e44c46da38ba50d8b",
+      "characters": 29751
     },
     "african-union-overview.md": {
       "source_url": "https://au.int/en/overview",
-      "sha256": "a15a633c1a89264671b12af207d4c69535c4aa0a1ef08f23900d695d7a83f68e",
-      "characters": 14572
+      "sha256": "b75bf3e9daa54959a0edb2ae73f58f3300b09150ea1caad6e465bd95901ed456",
+      "characters": 14610
     },
     "international-criminal-court.md": {
       "source_url": "https://www.icc-cpi.int/about/how-the-court-works",
-      "sha256": "68988b65c51ef057ca4a8a1562b2a529a23dba43a79e8e8499f7e86f55a88160",
-      "characters": 19051
+      "sha256": "9e93d2df5c879c3f832a4b484719b16f71760395b53de9321d8010fe0e2581ab",
+      "characters": 19294
     },
     "geneva-conventions.md": {
       "source_url": "https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries",
-      "sha256": "0f99a289491534eb224d1dd3cd6cbf4065cbb0cdb29f7d97493a43b96bc2e9ef",
-      "characters": 5255
+      "sha256": "b8e53471aa320a5017a6761590064c417050b7b5f927489f640d3cba5da87bf2",
+      "characters": 5488
     }
   }
 }

@@ -2,8 +2,9 @@
 
 Source: https://peacekeeping.un.org/en/principles-of-peacekeeping
 
+Source description: There are three basic principles that continue to set UN peacekeeping operations apart as a tool for maintaining international peace and security.These three principles are inter-related and mutually
 Principles of peacekeeping | UN Peacekeeping Skip to main content Peacekeeping 
-Principles of peacekeeping 
+# Principles of peacekeeping 
 
 There are three basic principles that continue to set UN peacekeeping operations apart as a tool for maintaining international peace and security. 
 
@@ -15,7 +16,7 @@ Impartiality
 
 Non-use of force except in self-defence and defence of the mandate 
 
-1. Consent of the parties 
+## 1. Consent of the parties 
 
 UN peacekeeping operations are deployed with the consent of the main parties to the conflict. This requires a commitment by the parties to a political process. Their acceptance of a peacekeeping operation provides the UN with the necessary freedom of action, both political and physical, to carry out its mandated tasks. 
 
@@ -23,7 +24,7 @@ In the absence of such consent, a peacekeeping operation risks becoming a party 
 
 The fact that the main parties have given their consent to the deployment of a United Nations peacekeeping operation does not necessarily imply or guarantee that there will also be consent at the local level, particularly if the main parties are internally divided or have weak command and control systems. Universality of consent becomes even less probable in volatile settings, characterized by the presence of armed groups not under the control of any of the parties, or by the presence of spoilers. 
 
-2. Impartiality 
+## 2. Impartiality 
 
 Impartiality is crucial to maintaining the consent and cooperation of the main parties, but should not be confused with neutrality or inactivity. United Nations peacekeepers should be impartial in their dealings with the parties to the conflict, but not neutral in the execution of their mandate. 
 
@@ -33,7 +34,7 @@ Notwithstanding the need to establish and maintain good relations with the parti
 
 Failure to do so may undermine the peacekeeping operation’s credibility and legitimacy, and may lead to a withdrawal of consent for its presence by one or more of the parties. 
 
-3. Non-use of force except in self-defence and defence of the mandate 
+## 3. Non-use of force except in self-defence and defence of the mandate 
 
 UN peacekeeping operations are not an enforcement tool. However, they may use force at the tactical level, with the authorization of the Security Council, if acting in self-defence and defence of the mandate. 
 
@@ -49,13 +50,13 @@ A UN peacekeeping operation should only use force as a measure of last resort. I
 
 Judgments concerning its use need to be made at the appropriate level within a mission, based on a combination of factors including mission capability; public perceptions; humanitarian impact; force protection; safety and security of personnel; and, most importantly, the effect that such action will have on national and local consent for the mission. 
 
-Related Links 
+## Related Links 
 
 The Charter of the United Nations 
 
 Mandates and the legal basis for UN peacekeeping 
 
-Related Documents 
+## Related Documents 
 
 UN Peacekeeping Operations: Principles and Guidelines - “Capstone Doctrine” 
 
@@ -66,7 +67,7 @@ New Partnership Agenda: Charting a New Horizon for UN Peacekeeping
 Infographic: Principles of UN Peacekeeping 
 
 Last updated: 11 June 2026 Share 
-Peacekeeping 
+## Peacekeeping 
 UN Peacekeeping helps countries in conflict restore stability and lay the foundations for sustainable peace. Visit the UN Peacekeeping homepage . 
 
 Go to top

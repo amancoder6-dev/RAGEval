@@ -1,19 +1,20 @@
- # RAG Evaluation Harness
+# RAG Evaluation Harness
 
 This repository implements a reproducible LangGraph RAG pipeline with simple, semantic, hybrid RRF, and cross-encoder reranking methods.
 
 ## Run with uv
 
 ```powershell
-cd RAGEval
+cd "C:\Users\Aman Yadav\aiengineeram\RAGEval"
 uv sync
-Copy-Item .env.example .env  # optional
-uv run python eval/generate_seed_questions.py
-uv run python scripts/fetch_docs.py
+uv run python scripts/fetch_geopolitics_docs.py
+uv run python eval/generate_geopolitics_questions.py
 uv run pytest tests/test_pipeline.py
-uv run python -m src.evaluation.runner --methods simple semantic hybrid rerank --thresholds eval/thresholds.json
+uv run python -m src.evaluation.runner --methods simple semantic hybrid rerank --thresholds eval/thresholds.json --run-name attempt_011_name
 ```
 
-Set `GROQ_API_KEY` in `.env` to enable Groq generation. The default model is `openai/gpt-oss-120b`.
+The runner creates a new, immutable `reports/attempts/<run-name>/` folder for each attempt. If `--run-name` is omitted, it creates a numbered attempt name. Root-level `reports/eval_summary.md`, `reports/eval_results.json`, and `reports/failures.json` mirror the latest completed run.
 
-Reports are written to `reports/eval_summary.md`, `reports/eval_results.json`, and `reports/failures.json`. Traces are written to `logs/<trace-id>.jsonl`.
+Groq generation is opt-in with `--use-llm`. Set `GROQ_API_KEY` in the workspace or parent `.env` file; the model defaults to `openai/gpt-oss-120b`. Provider rate limits can make LLM-enabled evaluations slow. Deterministic extractive generation is used by default. Local Qdrant in-memory mode is the default; set `QDRANT_MODE=cloud` to opt into configured cloud credentials.
+
+See [accuracy_optimization_history.md](reports/accuracy_optimization_history.md) for run-by-run comparisons and [geopolitics_comparison.md](reports/geopolitics_comparison.md) for the latest analysis. Request traces are written to `logs/<trace-id>.jsonl`.

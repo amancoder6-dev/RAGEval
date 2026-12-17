@@ -28,12 +28,23 @@ class TextExtractor(HTMLParser):
         super().__init__()
         self.parts: list[str] = []
         self.skip_depth = 0
+        self.metadata_seen: set[str] = set()
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag == "meta":
+            metadata = {key: value for key, value in attrs if value}
+            name = (metadata.get("name") or metadata.get("property") or "").lower()
+            content = metadata.get("content", "")
+            if name in {"description", "og:description"} and content and content not in self.metadata_seen:
+                self.metadata_seen.add(content)
+                self.parts.append(f"\nSource description: {content}\n")
         if tag in {"script", "style", "nav", "header", "footer", "form"}:
             self.skip_depth += 1
-        if not self.skip_depth and tag in {"p", "h1", "h2", "h3", "h4", "li", "tr", "td"}:
-            self.parts.append("\n")
+        if not self.skip_depth:
+            if tag in {"h1", "h2", "h3", "h4"}:
+                self.parts.append("\n" + "#" * int(tag[1]) + " ")
+            elif tag in {"p", "li", "tr", "td"}:
+                self.parts.append("\n")
 
     def handle_endtag(self, tag: str) -> None:
         if tag in {"script", "style", "nav", "header", "footer", "form"} and self.skip_depth:

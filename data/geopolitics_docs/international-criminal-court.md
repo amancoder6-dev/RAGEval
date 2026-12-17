@@ -2,10 +2,11 @@
 
 Source: https://www.icc-cpi.int/about/how-the-court-works
 
+Source description: The crimes The Court's founding treaty, called the Rome Statute, grants the ICC jurisdiction over four main crimes.
 How the Court works Skip to main content 
-How the Court works 
+# How the Court works 
 
-The crimes 
+### The crimes 
 
 The Court's founding treaty, called the Rome Statute, grants the ICC jurisdiction over four main crimes. 
 
@@ -22,11 +23,11 @@ On 15 December 2017, the Assembly of States Parties adopted by consensus a resol
 
 See The Rome Statute and Elements of Crimes 
 
-Legal process 
+## Legal process 
 
 As an international court, the ICC's legal process may function differently from that in your national jurisdiction. Below are a few highlights giving key information on the legal process. 
 
-Example investigation and case from start to finish 
+### Example investigation and case from start to finish 
 
 After crimes occur 
 
@@ -75,7 +76,7 @@ Sentences are served in countries that have agreed to enforce ICC sentences.
 
 If a verdict of guilt is not upheld, the person may be released. 
 
-Jurisdiction 
+### Jurisdiction 
 
 The Court may exercise jurisdiction in a situation where genocide, crimes against humanity or war crimes were committed on or after 1 July 2002 and: 
 
@@ -87,11 +88,11 @@ As of 17 July 2018, a situation in which an act of aggression would appear to ha
 
 In the absence of a UNSC referral of an act of aggression, the Prosecutor may initiate an investigation on his own initiative or upon request from a State Party. The Prosecutor shall first ascertain whether the Security Council has made a determination of an act of aggression committed by the State concerned. Where no such determination has been made within six months after the date of notification to the UNSC by the Prosecutor of the situation, the Prosecutor may nonetheless proceed with the investigation, provided that the Pre-Trial Division has authorized the commencement of the investigation. Also, under these circumstances, the Court shall not exercise its jurisdiction regarding a crime of aggression when committed by a national or on the territory of a State Party that has not ratified or accepted these amendments. 
 
-Complementarity 
+### Complementarity 
 
 The ICC is intended to complement, not to replace, national criminal systems; it prosecutes cases only when States do not are unwilling or unable to do so genuinely. 
 
-Cooperation 
+### Cooperation 
 
 As a judicial institution, the ICC does not have its own police force or enforcement body; thus, it relies on cooperation with countries worldwide for support, particularly for making arrests, transferring arrested persons to the ICC detention centre in The Hague, freezing suspects’ assets, and enforcing sentences. 
 
@@ -103,7 +104,7 @@ The Court works in particularly close cooperation with its host state, the Nethe
 
 Countries and other entities, including civil society groups such as NGOs, also cooperate with the Court in numerous ways, such as raising awareness of and building support for the Court and its mandate. The Court seeks to increase this ongoing cooperation through such means as seminars and conferences. 
 
-Ten key facts about the legal process 
+### Ten key facts about the legal process 
 
 Further to the Key Features listed above, here are some of the basics you may want to know: 
 
@@ -127,17 +128,17 @@ Appeals judges render decisions on appeals from the Prosecutor or Defence.
 
 If a case is closed without a verdict of guilt, it can be reopened if the Prosecutor presents new evidence. 
 
-How we are organized 
+## How we are organized 
 
 The Rome Statute established three separate bodies: The Assembly of States Parties, the International Criminal Court, which comprises four separate organs, and the Trust Fund for Victims. 
 
-The Rome Statute System 
+### The Rome Statute System 
 Image 
-The Assembly of States Parties 
+#### The Assembly of States Parties 
 
 Representatives of States Parties meet and provide management oversight for the Court, including electing judges and the Prosecutor and approving the ICC’s budget 
 Image 
-Four organs of the ICC 
+#### Four organs of the ICC 
 
 Presidency Conducts external relations with States, coordinates judicial matters such as assigning judges, situations and cases to divisions, and oversees the Registry's administrative work 
 
@@ -147,11 +148,11 @@ OTP Conducts preliminary examinations, investigations, and prosecutions
 
 Registry Conducts non-judicial activities, such as security, interpretation, outreach, support to Defence and victims' lawyers, and more 
 Image 
-Trust Fund for Victims 
+#### Trust Fund for Victims 
 
 Provides assistance, support and reparations to victims 
 
-States Parties to the Rome Statute 
+### States Parties to the Rome Statute 
 
 States Parties support the Court, accept the ICC's jurisdiction, and also work to incorporate the rules stipulated in the Rome Statute into their own judicial systems. Thus, each country that becomes a State Party brings the world closer to an ICC universal protection under the Rome Statute system. 
 
@@ -161,19 +162,19 @@ Although the Court's expenses are funded primarily by States Parties, it can als
 
 While States Parties to the Rome Statute have an obligation to cooperate with the Court, countries that are not yet States Parties may also provide ad hoc voluntary cooperation. 
 Image 
-"As the challenges faced by the Court grow in number, complexity, and nature, States Parties’ support must grow in resolve, commitment, and strength. The Court – our Court – is needed now more than ever." 
+### "As the challenges faced by the Court grow in number, complexity, and nature, States Parties’ support must grow in resolve, commitment, and strength. The Court – our Court – is needed now more than ever." 
 
 President of the Assembly of States Parties to the Rome Statute, H.E. Ms. Päivi Kaukoranta 
 
 Learn more about the Assembly of States Parties . 
 
-Trust Fund for Victims 
+### Trust Fund for Victims 
 
 Though the Trust Fund for Victims is separate from the Court, it was created in 2004 by the Assembly of States Parties, in accordance with article 79 of the Rome Statute. The Fund's mission is to support and implement programmes that address harms resulting from genocide, crimes of humanity and war crimes. To achieve this mission, the TFV has a two-fold mandate: (i) to implement Court-Ordered reparations and (ii) to provide physical, psychological, and material support to victims and their families. By assisting victims to return to a dignified and contributory life within their communities, the TFV contributes to realizing sustainable and long-lasting peace by promoting restorative justice and reconciliation. 
 
-Where we operate 
+## Where we operate 
 
-Seat of the Court in The Hague, the Netherlands 
+### Seat of the Court in The Hague, the Netherlands 
 
 The ICC's permanent premises, located at Oude Waalsdorperweg 10 2597 AK, The Hague The Netherlands. 
 
@@ -185,39 +186,39 @@ The new premises are funded by the States Parties to the Rome Statute. The host 
 
 In 2010 the Danish firm schmidt hammer lassen was selected to design the new premises, as its design met all the ICC's criteria, including design quality, sustainability, functionality and cost. In October 2012 the tendering procedure for the general contractor was completed and the combination Visser & Smit Bouw and Boele & van Eesteren ("Courtys") was selected to realize the ICC permanent premises. 
 
-Country offices 
+### Country offices 
 
 The ICC has offices or field presences in several of the countries in which investigations are being conducted. 
 
 Those wishing to cooperate with the Court at these local offices, participate in proceedings, assist in Outreach activities, or otherwise engage with the Court in the field are welcome to contact the offices. 
 
-Bangui, Central African Republic 
+#### Bangui, Central African Republic 
 
 ICC Outreach Unit OutreachICC@icc-cpi.int 
 
-Democratic Republic of the Congo (DRC) 
+#### Democratic Republic of the Congo (DRC) 
 
 ICC Outreach Unit InfoRDC@icc-cpi.int 
 
-Kampala, Uganda 
+#### Kampala, Uganda 
 
 ICC Outreach Unit InfoUganda@icc-cpi.int 
 
-Mali 
+#### Mali 
 
 ICC Outreach Unit CPIInfoMali@icc-cpi.int 
 
-Kyiv, Ukraine 
+#### Kyiv, Ukraine 
 
 ICC Outreach Unit OutreachICC@icc-cpi.int 
 
-Liaison office in New York 
+### Liaison office in New York 
 
 The ICC has a liaison office to the United Nations in New York, USA, which is primarily responsible for coordinating ICC-related events or activities at the UN headquarters. Diplomats and others involved in these events are welcome to contact this office. 
 
 ICC's Liaison Office to the United Nations Head of the Office, Ms Karen Mosoti 866 United Nations Plaza, Suite 476 New York NY 10017 Tel: 1 212 486 1346/47/62 Fax: 1 212 486 1361 liaisonofficeny@icc-cpi.int 
 
-Detention centre 
+### Detention centre 
 
 The ICC detention centre is used to hold in safe, secure and humane custody those detained by the ICC. It is not used for enforcing sentences; convicted persons serve sentences in one of the States Parties which have concluded agreements on enforcement of sentences with the ICC and have accepted to place a particular convicted person or persons within a national facility. Until such an arrangement is made, a convicted person remains temporarily in the detention centre. 
 

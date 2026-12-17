@@ -1,0 +1,394 @@
+[
+  {
+    "method": "simple",
+    "question_id": "Q10",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "This principle of �national treatment� (giving [wto-principles.md § Principles of the trading system § Trade without discrimination]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q12",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Source description: Department of Peace Operations [un-peacekeeping-mandates.md § Un Peacekeeping Mandates]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q15",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The Court’s opinion, together with the relatively high number of parties to the Convention, suggests that the instrument states the current general international law of treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q21",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "All Members shall refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any state, or in any other manner inconsistent with the Purposes of the United Nations [un-charter.md § United Nations Charter (full text) § Chapter I: Purposes and Principles § Article 2]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q22",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "Most-favoured-nation (MFN): treating other people equally Under the WTO agreements, countries cannot normally discriminate between their trading partners [wto-principles.md § Principles of the trading system § Trade without discrimination]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q25",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Source description: Department of Peace Operations [un-peacekeeping-mandates.md § Un Peacekeeping Mandates]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q26",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Decisions of the Security Council on all other matters shall be made by an affirmative vote of nine members including the concurring votes of the permanent members; provided that, in decisions under Chapter VI, and under paragraph 3 of Article 52, a party to a dispute shall abstain from voting [un-charter.md § United Nations Charter (full text) § Chapter V: The Security Council § Article 27]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q32",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The legal limits to the destruction of natural resources in non-international armed conflicts: Applying international humanitarian law [geneva-conventions.md § The Geneva Conventions and their Commentaries § From the International Review of the Red Cross § ]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q36",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "All Members of the United Nations, in order to contribute to the maintenance of international peace and security, undertake to make available to the Security Council, on its call and in accordance with a special agreement or agreements, armed forces, assistance, and facilities, including rights of passage, necessary for the purpose of maintaining international peace and security [un-charter.md § United Nations Charter (full text) § Chapter VII: Action with Respect to Threats to the Peace, Breaches of the Peace, and Acts of Aggression § Article 43] The Security Council shall determine the existence of any threat to the peace, breach of the peace, or act of aggression and shall make recommendations, or decide what measures shall be taken in accordance with Articles 41 and 42, to maintain or restore international peace and security [un-charter.md § United Nations Charter (full text) § Chapter VII: Action with Respect to Threats to the Peace, Breaches of the Peace, and Acts of Aggression § Article 39]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q41",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The International Court of Justice observed in the Gabčíkovo-Nagymaros Project case in this respect: “…[a]rticles 65 to 67 of the Vienna Convention on the Law of Treaties, if not codifying customary law, at least generally reflect customary international law and contain certain procedural principles which are based on an obligation to act in good faith” ( I.C.J [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties] Law of International Relations [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q43",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Accelerating intra-African trade and boosting Africa’s trading position in the global market by strengthening Africa’s common voice and policy space in global trade negotiations [african-union-overview.md § About the African Union § Agenda 2063] The WTO system contributes to development [wto-principles.md § Principles of the trading system § Encouraging development]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q44",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Promote democratic principles and institutions, popular participation and good governance; [african-union-overview.md § About the African Union]"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q46",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q47",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q48",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q49",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "simple",
+    "question_id": "Q50",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q10",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "National treatment: Treating foreigners and locals equally Imported [wto-principles.md § Principles of the trading system § Trade without discrimination]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q15",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The Court’s opinion, together with the relatively high number of parties to the Convention, suggests that the instrument states the current general international law of treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q18",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "To promote international cooperation, having due regard to the Charter of the United Nations and the Universal Declaration of Human Rights [african-union-overview.md § About the African Union]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q21",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "All Members shall refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any state, or in any other manner inconsistent with the Purposes of the United Nations [un-charter.md § United Nations Charter (full text) § Chapter I: Purposes and Principles § Article 2]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q22",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "Most-favoured-nation (MFN): treating other people equally Under the WTO agreements, countries cannot normally discriminate between their trading partners [wto-principles.md § Principles of the trading system § Trade without discrimination]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q25",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Source description: Department of Peace Operations [un-peacekeeping-mandates.md § Un Peacekeeping Mandates]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q26",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Decisions of the Security Council on all other matters shall be made by an affirmative vote of nine members including the concurring votes of the permanent members; provided that, in decisions under Chapter VI, and under paragraph 3 of Article 52, a party to a dispute shall abstain from voting [un-charter.md § United Nations Charter (full text) § Chapter V: The Security Council § Article 27]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q32",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "The legal limits to the destruction of natural resources in non-international armed conflicts: Applying international humanitarian law [geneva-conventions.md § The Geneva Conventions and their Commentaries § From the International Review of the Red Cross § ]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q36",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The Security Council shall determine the existence of any threat to the peace, breach of the peace, or act of aggression and shall make recommendations, or decide what measures shall be taken in accordance with Articles 41 and 42, to maintain or restore international peace and security [un-charter.md § United Nations Charter (full text) § Chapter VII: Action with Respect to Threats to the Peace, Breaches of the Peace, and Acts of Aggression § Article 39] United Nations Charter (full text) § Chapter VII: Action with Respect to Threats to the Peace, Breaches of the Peace, and Acts of Aggression § Article 48 [un-charter.md § United Nations Charter (full text) § Chapter VII: Action with Respect to Threats to the Peace, Breaches of the Peace, and Acts of Aggression § Article 48]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q41",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "This is also confirmed by the fact that its substantive provisions were by consensus copied into the 1986 Vienna Convention on the Law of Treaties between States and International Organizations or between International Organizations [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties] The Court’s opinion, together with the relatively high number of parties to the Convention, suggests that the instrument states the current general international law of treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q43",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Accelerating intra-African trade and boosting Africa’s trading position in the global market by strengthening Africa’s common voice and policy space in global trade negotiations [african-union-overview.md § About the African Union § Agenda 2063] These principles are the foundation of the multilateral trading system [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q46",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q47",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q48",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q49",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "semantic",
+    "question_id": "Q50",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q17",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "“…freedom, equality, justice and dignity are essential objectives for the achievement of the legitimate aspirations of the African peoples…” [african-union-overview.md § About the African Union § References § ]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q21",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "All Members shall refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any state, or in any other manner inconsistent with the Purposes of the United Nations [un-charter.md § United Nations Charter (full text) § Chapter I: Purposes and Principles § Article 2]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q26",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Decisions of the Security Council on all other matters shall be made by an affirmative vote of nine members including the concurring votes of the permanent members; provided that, in decisions under Chapter VI, and under paragraph 3 of Article 52, a party to a dispute shall abstain from voting [un-charter.md § United Nations Charter (full text) § Chapter V: The Security Council § Article 27]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q36",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "The Security Council shall determine the existence of any threat to the peace, breach of the peace, or act of aggression and shall make recommendations, or decide what measures shall be taken in accordance with Articles 41 and 42, to maintain or restore international peace and security [un-charter.md § United Nations Charter (full text) § Chapter VII: Action with Respect to Threats to the Peace, Breaches of the Peace, and Acts of Aggression § Article 39] United Nations Charter (full text) § Chapter VII: Action with Respect to Threats to the Peace, Breaches of the Peace, and Acts of Aggression § Article 48 [un-charter.md § United Nations Charter (full text) § Chapter VII: Action with Respect to Threats to the Peace, Breaches of the Peace, and Acts of Aggression § Article 48]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q41",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "This is also confirmed by the fact that its substantive provisions were by consensus copied into the 1986 Vienna Convention on the Law of Treaties between States and International Organizations or between International Organizations [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties] The Court’s opinion, together with the relatively high number of parties to the Convention, suggests that the instrument states the current general international law of treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q43",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Accelerating intra-African trade and boosting Africa’s trading position in the global market by strengthening Africa’s common voice and policy space in global trade negotiations [african-union-overview.md § About the African Union § Agenda 2063] These principles are the foundation of the multilateral trading system [wto-principles.md § Wto Principles]"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q46",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q47",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q48",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q49",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "hybrid",
+    "question_id": "Q50",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q21",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "All Members shall refrain in their international relations from the threat or use of force against the territorial integrity or political independence of any state, or in any other manner inconsistent with the Purposes of the United Nations [un-charter.md § United Nations Charter (full text) § Chapter I: Purposes and Principles § Article 2]"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q25",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Source description: Department of Peace Operations [un-peacekeeping-mandates.md § Un Peacekeeping Mandates]"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q26",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Decisions of the Security Council on all other matters shall be made by an affirmative vote of nine members including the concurring votes of the permanent members; provided that, in decisions under Chapter VI, and under paragraph 3 of Article 52, a party to a dispute shall abstain from voting [un-charter.md § United Nations Charter (full text) § Chapter V: The Security Council § Article 27]"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q29",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "In making recommendations under this Article the Security Council should also take into consideration that legal disputes should as a general rule be referred by the parties to the International Court of Justice in accordance with the provisions of the Statute of the Court [un-charter.md § United Nations Charter (full text) § Chapter VI: Pacific Settlement of Disputes § Article 36]"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q36",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "To maintain international peace and security, and to that end: to take effective collective measures for the prevention and removal of threats to the peace, and for the suppression of acts of aggression or other breaches of the peace, and to bring about by peaceful means, and in conformity with the principles of justice and international law, adjustment or settlement of international disputes or situations which might lead to a breach of the peace; [un-charter.md § United Nations Charter (full text) § Chapter I: Purposes and Principles § Article 1] All Members of the United Nations, in order to contribute to the maintenance of international peace and security, undertake to make available to the Security Council, on its call and in accordance with a special agreement or agreements, armed forces, assistance, and facilities, including rights of passage, necessary for the purpose of maintaining international peace and security [un-charter.md § United Nations Charter (full text) § Chapter VII: Action with Respect to Threats to the Peace, Breaches of the Peace, and Acts of Aggression § Article 43]"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q41",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "This is also confirmed by the fact that its substantive provisions were by consensus copied into the 1986 Vienna Convention on the Law of Treaties between States and International Organizations or between International Organizations [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties] The Court’s opinion, together with the relatively high number of parties to the Convention, suggests that the instrument states the current general international law of treaties [vienna-convention-law-of-treaties.md § Vienna Convention Law Of Treaties]"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q43",
+    "wrong_chunk_retrieved": false,
+    "right_chunk_retrieved_but_generation_failed": true,
+    "generated_answer": "Accelerating intra-African trade and boosting Africa’s trading position in the global market by strengthening Africa’s common voice and policy space in global trade negotiations [african-union-overview.md § About the African Union § Agenda 2063] The WTO system contributes to development [wto-principles.md § Principles of the trading system § Encouraging development]"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q46",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q47",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q48",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q49",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  },
+  {
+    "method": "rerank",
+    "question_id": "Q50",
+    "wrong_chunk_retrieved": true,
+    "right_chunk_retrieved_but_generation_failed": false,
+    "generated_answer": "INSUFFICIENT_CONTEXT"
+  }
+]

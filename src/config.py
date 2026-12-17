@@ -21,6 +21,7 @@ class Settings(BaseSettings):
     qdrant_mode: str = "local"
     trace_dir: str = "logs"
     rag_use_llm: bool = False
+    groq_request_interval_seconds: float = 9.0
 
 
 def get_settings() -> Settings:

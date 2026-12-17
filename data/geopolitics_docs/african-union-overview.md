@@ -2,8 +2,9 @@
 
 Source: https://au.int/en/overview
 
+Source description: The African Union (AU) is a continental body consisting of the 55 member states that make up the countries of the African Continent. It was officially launched in 2002 as a successor to the Organisation of African Unity (OAU, 1963-1999). History:
 About the African Union | African Union Skip to main content 
-About the African Union 
+# About the African Union 
 Share: 
 Share on Facebook 
 
@@ -89,7 +90,7 @@ To ensure the realisation of its objectives and the attainment of the Pan Africa
 
 Read the speeches from the 1st OAU Summit in 1963 
 
-Agenda 2063 
+## Agenda 2063 
 Flagship Projects Integrated High Speed Train Network 
 Connecting African capitals and commercial centers through a High-Speed Train Network; facilitating the movement of goods, factor services and people as well as reducing transport costs and relieving congestion of current and future systems through increased rail connectivity. 
 
@@ -151,21 +152,27 @@ Provide an authoritative resource on the authentic history of Africa and African
 
 More 
 
-References 
+## References 
+
+### 
 
 “…it is the inalienable right of all people to control their own destiny…” 
 
 (OAU Charter 1963) 
 
+### 
+
 "Today Africa has emerged from (its)dark passage. Our Armageddon is past. Africa has been reborn as a free continent and Africans have been reborn as free men. Today, we look to the future calmly, confidently and courageously. We look ot the vision of an Africa not merely free but united.” 
 
 Emperor Haile Selassie 1 May 25, 1963 
+
+### 
 
 “…freedom, equality, justice and dignity are essential objectives for the achievement of the legitimate aspirations of the African peoples…” 
 
 (OAU Charter 1963) 
 
-Key Resources 
+## Key Resources 
 
 Key 
 
@@ -174,7 +181,7 @@ Speeches
 All Documents 
 Reports Second Continental Report on The Implementation of Agenda 2063 2022-02-10 
 Agenda 2063 is Africa’s development blueprint to achieve inclusive and sustainable socio-economic development over a 50-year period. 
-Event International Conference on Disaster Risk Reduction and Resilient in Africa 2026-10-13 
+Decisions and Declarations DORAL DECLARATION: African Union at G20 Leaders’ Summit 2026-12-15 Event International Conference on Disaster Risk Reduction and Resilient in Africa 2026-10-13 
 INTERNATIONAL CONFERENCE ON DISASTER RISK REDUCTION AND RESILIENT IN AFRICA 
 Decisions and Declarations Decisions of the Forty-Ninth Ordinary Session of the Executive Council 2026-07-29 
 EXECUTIVE COUNCIL 
@@ -184,8 +191,6 @@ Forty- Ninth Ordinary Session
 28 – 29 July 2026 
 
 Addis Ababa, ETHIOPIA 
-Press releases African Union Institute for Statistics (STATAFRIC) Hosts, for the First time in Africa, the meeting of the United Nations Committee of Experts on Business and Trade Statistics (UNCEBTS) 2026-07-01 
-The African Union Institute for Statistics, STATAFRIC, hosted the ninth Steering Committee meeting of the United Nations Committee of Exp 
 More Speech Speeches Talking Points For The High-Level Event On Launch Of Africa Common Position And Priorities At The 2026 Un Water Conference H.E. MOSES VILAKATI – COMMISSIONER, ARBE 2026-12-10 Speech Speeches Keynote Address by H.E. Amb. Selma Malika Haddadi, Deputy Chairperson, AUC, on the Occasion of the High-Level Donor Engagement Platform for the Official Development Assistance (ODA)-Eligible Funding Window of the African Union Peace Fund 2026-12-10 Speech Speeches Talking points for side event on: Water-responsive Urbanism for Africa’s Secondary Cities. Harsen Nyambe Nyambe – SEBE Director 2026-12-09 Speech Speeches Talking Points for the Presidential Event on Climate Resilience Water Investment H.E Moses Vilakati- Commissioner Arbe 2026-12-09 More Reports Second Continental Report on The Implementation of Agenda 2063 2022-02-10 
 Agenda 2063 is Africa’s development blueprint to achieve inclusive and sustainable socio-economic development over a 50-year period. 
 Documents Africa Common Position and Priorities: A Resilient Africa with Sustainable Water Availability and Safe Sanitation for All 2026-12-10 Documents Africa's Development Dynamics 2026 2026-12-09 Documents Brief on the State of Technology-Facilitated Violence Against Women and Girls in Africa 2026-12-08 More

@@ -4,5 +4,6 @@
   "min_mrr_at_5": 0.72,
   "min_answer_accuracy": 0.84,
   "max_hallucination_rate": 0.05,
-  "require_rerank_beats_simple": true
+  "require_rerank_beats_simple": true,
+  "require_all_methods_pass": true
 }

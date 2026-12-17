@@ -2,8 +2,13 @@
 
 Source: https://www.wto.org/english/thewto_e/whatis_e/tif_e/fact2_e.htm
 
+Source description: The WTO is the only international body dealing with the rules of trade between nations.
+
+At its heart are the WTO agreements, the legal ground-rules for international commerce and for trade policy. 
+
+Source description: The WTO agreements are lengthy and complex because they are legal texts covering a wide range of activities. They deal with: agriculture, textiles and clothing, banking, telecommunications, government purchases, industrial standards and product safety, food sanitation regulations, intellectual property, and much more. But a number of simple, fundamental principles run throughout all of these documents. These principles are the foundation of the multilateral trading system.
 WTO | Understanding the WTO - principles of the trading system 
-WORLD TRADE ORGANIZATION 
+# WORLD TRADE ORGANIZATION 
 
 Home | About WTO | News & events | Trade topics | WTO membership | Documents & resources | External relations 
 
@@ -26,18 +31,18 @@ principles
 
 UNDERSTANDING THE WTO: BASICS 
 
-Principles of the trading system 
+# Principles of the trading system 
 
 The WTO agreements are lengthy and complex because they are legal texts covering a wide range of activities. They deal with: agriculture, textiles and clothing, banking, telecommunications, government purchases, industrial standards and product safety, food sanitation regulations, intellectual property, and much more. But a number of simple, fundamental principles run throughout all of these documents. These principles are the foundation of the multilateral trading system. 
 
 A closer look at these principles: 
 Click the + to open an item. A tree for site navigation will open here if you enable JavaScript in your browser. 
 
-More introductory information 
+#### More introductory information 
 
 The WTO in Brief 
 back to top 
-Trade without discrimination 
+## Trade without discrimination 
 
 1.
  Most-favoured-nation (MFN): treating other people equally Under the WTO agreements, countries cannot normally discriminate between their trading partners. Grant someone a special favour (such as a lower customs duty rate for one of their products) and you have to do the same for all other WTO members. 
@@ -71,7 +76,7 @@ Some exceptions are allowed. For example, countries can set up a free trade agre
 National treatment only applies once a product, service or item of intellectual property has entered the market. Therefore, charging customs duty on an import is not a violation of national treatment even if locally-produced products are not charged an equivalent tax. 
 
 back to top 
-Freer trade: gradually,
+## Freer trade: gradually,
  through negotiation 
 
 Lowering trade barriers is one of the most obvious means of encouraging trade. The barriers concerned include customs duties (or tariffs) and measures such as import bans or quotas that restrict quantities selectively. From time to time other issues such as red tape and exchange rate policies have also been discussed. 
@@ -86,7 +91,7 @@ Opening markets can be beneficial, but it also requires adjustment. The WTO agre
  �progressive liberalization�. Developing countries are usually given longer to fulfil their obligations. 
 
 back to top 
-Predictability: through
+## Predictability: through
  binding and transparency 
 
 Sometimes, promising not to raise a trade barrier can be as important as lowering one, because the promise gives businesses a clearer view of their future opportunities. With stability and predictability, investment is encouraged, jobs are created and consumers can fully enjoy the benefits of competition
@@ -132,7 +137,7 @@ The system tries to improve predictability and stability in other ways as well. 
  countries� trade rules as clear and public (�transparent�) as possible. Many WTO agreements require governments to disclose their policies and practices publicly within the country or by notifying the WTO. The regular surveillance of national trade policies through the Trade Policy Review Mechanism provides a further means of encouraging transparency both domestically and at the multilateral level. 
 
 back to top 
-Promoting fair competition 
+## Promoting fair competition 
 
 The WTO is sometimes described as a
  �free trade� institution, but that is not entirely accurate. The system does allow tariffs and, in limited circumstances, other forms of protection. More accurately, it is a system of rules dedicated to open, fair and undistorted competition. 
@@ -144,7 +149,7 @@ Many of the other WTO agreements aim to support fair competition: in agriculture
  �plurilateral� agreement because it is signed by only a few WTO members) extends competition rules to purchases by thousands of government entities in many countries. And so on. 
 
 back to top 
-Encouraging development
+## Encouraging development
  and economic reform 
 
 The WTO system contributes to development. On the other hand, developing countries need flexibility in the time they take to implement the
@@ -156,7 +161,7 @@ At the end of the Uruguay Round, developing countries were prepared to take on m
  � particularly so for the poorest, �least-developed� countries. A ministerial decision adopted at the end of the round says better-off countries should accelerate implementing market access commitments on goods exported by the least-developed countries, and it seeks increased technical assistance for them. More recently, developed countries have started to allow duty-free and quota-free imports for almost all products from least-developed countries. On all of this, the WTO and its members are still going through a learning process. The current Doha Development Agenda includes developing
  countries� concerns about the difficulties they face in implementing the Uruguay Round agreements. 
 
-Share 
+## Share 
 
 The principles 
 

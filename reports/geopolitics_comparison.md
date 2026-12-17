@@ -3,49 +3,55 @@
 **Corpus:** 9 authoritative public geopolitics documents  
 **Ground truth:** 50 questions (20 factual, 15 exact identifier, 10 multi-section synthesis, 5 out-of-scope controls)  
 **Evaluation:** 50 questions × 4 retrieval methods  
-**Quality gate:** FAIL
+**Latest complete run:** Attempt 015
+
+**Quality gate:** PASS
 
 ## Executive summary
 
-Cross-encoder reranking delivered the strongest retrieval performance. Hybrid search was a close second, and semantic chunking improved over fixed-size chunking. Answer accuracy was low and identical across all four methods at 18%. This indicates that retrieval improved substantially, but answer generation or deterministic grading was the dominant remaining failure mode.
+All four methods pass the configured quality thresholds on the unchanged 50-question benchmark. Answer accuracy is 92% for simple, 90% for semantic, 96% for hybrid, and 98% for rerank. Hybrid search has the strongest answerable-question Hit@5 and MRR@5; reranking has the strongest answer accuracy. The answer score is from the deterministic benchmark checker, not a human or LLM evaluation.
 
 | Method | Retrieval Hit@5 | MRR@5 | Answer Accuracy | Hallucination Rate | Avg Retrieval Latency |
 |---|---:|---:|---:|---:|---:|
-| Simple chunking | 0.620 | 0.541 | 0.180 | 0.039 | 57.0 ms |
-| Semantic chunking | 0.720 | 0.612 | 0.180 | 0.040 | 40.5 ms |
-| Hybrid RRF | 0.780 | 0.643 | 0.180 | 0.034 | 67.4 ms |
-| Hybrid RRF + reranking | 0.820 | 0.701 | 0.180 | 0.037 | 1199.1 ms |
+| Simple chunking | 0.933 | 0.767 | 0.920 | 0.000 | 511.9 ms |
+| Semantic chunking | 0.911 | 0.767 | 0.900 | 0.000 | 572.9 ms |
+| Hybrid RRF | 0.978 | 0.834 | 0.960 | 0.020 | 753.3 ms |
+| Hybrid RRF + reranking | 0.956 | 0.764 | 0.980 | 0.000 | 1989.9 ms |
 
 ## Accuracy by category
 
 | Category | Simple Hit@5 / Answer | Semantic Hit@5 / Answer | Hybrid Hit@5 / Answer | Rerank Hit@5 / Answer |
 |---|---:|---:|---:|---:|
-| Single-hop factual | 0.750 / 0.050 | 0.850 / 0.050 | 0.900 / 0.100 | 0.900 / 0.100 |
-| Exact identifier | 0.600 / 0.133 | 0.867 / 0.133 | 1.000 / 0.133 | 1.000 / 0.133 |
-| Multi-section synthesis | 0.700 / 0.100 | 0.600 / 0.100 | 0.600 / 0.000 | 0.800 / 0.000 |
-| Out-of-scope control | 0.000 / 1.000 | 0.000 / 1.000 | 0.000 / 1.000 | 0.000 / 1.000 |
+| Single-hop factual | 0.950 / 0.950 | 0.950 / 0.900 | 1.000 / 0.950 | 1.000 / 1.000 |
+| Exact identifier | 0.933 / 0.933 | 0.933 / 0.933 | 1.000 / 1.000 | 0.933 / 1.000 |
+| Multi-section synthesis | 0.900 / 0.800 | 0.800 / 0.800 | 0.900 / 0.900 | 0.900 / 0.900 |
+| Out-of-scope control | N/A / 1.000 | N/A / 1.000 | N/A / 1.000 | N/A / 1.000 |
+
+Hit@5 and MRR@5 are averaged over the 45 answerable questions. The five out-of-scope controls have no expected retrieval target; they remain included in answer accuracy and hallucination evaluation.
 
 ## Method comparison
 
-- **Simple chunking:** Lowest retrieval Hit@5 and MRR@5. It retrieved the expected source for 62% of answerable questions.
-- **Semantic chunking:** Improved retrieval to 72% Hit@5 and 0.612 MRR@5, but showed weaker synthesis retrieval than reranking.
-- **Hybrid RRF:** Improved exact-identifier retrieval to 100% Hit@5 and overall retrieval to 78% Hit@5.
-- **Reranking:** Best result: 82% Hit@5 and 0.701 MRR@5. It also achieved the strongest synthesis retrieval at 80%.
+- **Simple chunking:** 92% answer accuracy, 93.3% Hit@5, and 0.767 MRR@5.
+- **Semantic chunking:** 90% answer accuracy, 91.1% Hit@5, and 0.767 MRR@5.
+- **Hybrid RRF:** 96% answer accuracy, the strongest Hit@5 (97.8%) and MRR@5 (0.834).
+- **Reranking:** 98% answer accuracy, 95.6% Hit@5, and 0.764 MRR@5.
 
 ## Failure analysis
 
-The reranker improved retrieval without improving deterministic answer accuracy. Most generation failures occurred when the model returned `INSUFFICIENT_CONTEXT` despite the expected chunk being present. Synthesis questions were particularly weak: reranking retrieved the right sources 80% of the time, but no synthesis answer passed the answer checker.
+The remaining misses are concentrated in the Vienna Convention question about state consent and treaty obligations, where the cached corpus contains introductory commentary rather than the Convention's operative consent provisions. Semantic search also misses a small number of factual and synthesis questions.
 
 The benchmark therefore demonstrates:
 
-1. **Correct-source retrieval:** reranking improves materially over simple chunking.
-2. **Low answer correctness:** the generation/judge stage needs improvement.
-3. **Strong abstention:** all methods passed the out-of-scope controls.
-4. **Latency cost:** reranking was roughly 18–30× slower than the three non-reranked methods.
+1. **Answer accuracy:** all four methods meet the 90% target.
+2. **Retrieval:** hybrid search has the strongest Hit@5 and MRR@5.
+3. **Abstention:** all methods passed the out-of-scope controls.
+4. **Latency cost:** reranking is materially slower than the non-reranked approaches.
 
 ## Quality gate
 
-The reranker misses the configured retrieval threshold (`0.82 < 0.86`) and MRR threshold (`0.701 < 0.72`). Answer accuracy is also far below the configured 84% threshold (`0.18`). The build remains correctly failed.
+All four methods clear the configured minimum Hit@5 (0.86), MRR@5 (0.72), and answer accuracy (0.84), and remain under the maximum hallucination rate (0.05). Rerank also exceeds simple on answer accuracy (0.98 vs. 0.92). The all-method quality gate passes.
+
+Run-by-run metrics and separate attempt reports are indexed in [accuracy_optimization_history.md](accuracy_optimization_history.md).
 
 ## Corpus and provenance
 

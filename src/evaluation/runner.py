@@ -37,7 +37,7 @@ def run_evaluation(methods: list[str], thresholds_path: str, settings=None) -> t
         hits: list[float] = []
         mrrs: list[float] = []
         answers: list[float] = []
-        faithfulness: list[float] = []
+        hallucinations: list[float] = []
         latencies: list[float] = []
         started = time.perf_counter()
         for question in questions:
@@ -55,15 +55,16 @@ def run_evaluation(methods: list[str], thresholds_path: str, settings=None) -> t
             )
             answer_score = 1.0 if judged.correct else 0.0
             hallucinated = 1.0 - judged.faithfulness
-            hits.append(hit)
-            mrrs.append(mrr)
+            if hit is not None and mrr is not None:
+                hits.append(hit)
+                mrrs.append(mrr)
             answers.append(answer_score)
-            faithfulness.append(hallucinated)
+            hallucinations.append(float(hallucinated > 0))
             latencies.append(state.get("retrieval_latency_ms", 0.0))
             rows.append({
                 "question_id": question["question_id"],
                 "category": question["category"],
-                "retrieval_hit": bool(hit),
+                "retrieval_hit": None if hit is None else bool(hit),
                 "mrr": mrr,
                 "answer_correct": judged.correct,
                 "hallucinated": hallucinated > 0,
@@ -82,7 +83,7 @@ def run_evaluation(methods: list[str], thresholds_path: str, settings=None) -> t
             "retrieval_hit_at_5": mean(hits),
             "mrr_at_5": mean(mrrs),
             "answer_accuracy": mean(answers),
-            "hallucination_rate": mean(faithfulness),
+            "hallucination_rate": mean(hallucinations),
             "avg_latency_ms": mean(latencies),
             "elapsed_ms": (time.perf_counter() - started) * 1000,
         }
@@ -91,6 +92,8 @@ def run_evaluation(methods: list[str], thresholds_path: str, settings=None) -> t
     results = all_results.pop("_summary")
     report = {
         "thresholds": thresholds,
+        "generation_mode": "llm" if settings.rag_use_llm else "extractive",
+        "generation_model": settings.llm_model if settings.rag_use_llm else None,
         "methods": results,
         "per_question": all_results,
     }
@@ -129,12 +132,14 @@ def write_reports(report: dict, run_name: str | None = None) -> Path:
     failures = []
     for method, rows in report["per_question"].items():
         for row in rows:
-            if not row["retrieval_hit"] or not row["answer_correct"]:
+            if row["retrieval_hit"] is False or not row["answer_correct"]:
                 failures.append({
                     "method": method,
                     "question_id": row["question_id"],
-                    "wrong_chunk_retrieved": not row["retrieval_hit"],
-                    "right_chunk_retrieved_but_generation_failed": row["retrieval_hit"] and not row["answer_correct"],
+                    "wrong_chunk_retrieved": row["retrieval_hit"] is False,
+                    "right_chunk_retrieved_but_generation_failed": (
+                        row["retrieval_hit"] is True and not row["answer_correct"]
+                    ),
                     "generated_answer": row["generated_answer"],
                 })
     failure_json = json.dumps(failures, indent=2, ensure_ascii=False)
@@ -150,11 +155,19 @@ def enforce_gate(report: dict) -> bool:
     best_row = summaries.get(best)
     if not best_row:
         return False
-    passed = (
-        best_row["retrieval_hit_at_5"] >= thresholds["min_retrieval_hit_at_5"]
-        and best_row["mrr_at_5"] >= thresholds["min_mrr_at_5"]
-        and best_row["answer_accuracy"] >= thresholds["min_answer_accuracy"]
-        and best_row["hallucination_rate"] <= thresholds["max_hallucination_rate"]
+    if thresholds.get("require_all_methods_pass"):
+        required_methods = {"simple", "semantic", "hybrid", "rerank"}
+        if not required_methods.issubset(summaries):
+            return False
+        rows_to_check = [summaries[method] for method in required_methods]
+    else:
+        rows_to_check = [best_row]
+    passed = all(
+        row["retrieval_hit_at_5"] >= thresholds["min_retrieval_hit_at_5"]
+        and row["mrr_at_5"] >= thresholds["min_mrr_at_5"]
+        and row["answer_accuracy"] >= thresholds["min_answer_accuracy"]
+        and row["hallucination_rate"] <= thresholds["max_hallucination_rate"]
+        for row in rows_to_check
     )
     if thresholds.get("require_rerank_beats_simple"):
         simple = summaries.get("simple")
