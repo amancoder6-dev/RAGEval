@@ -7,7 +7,7 @@ See [architecture.md](architecture.md) for the architecture and workflow diagram
 ## Run with uv
 
 ```powershell
-cd "C:\Users\Aman Yadav\aiengineeram\RAGEval"
+cd "location"
 uv sync
 uv run python scripts/fetch_geopolitics_docs.py
 uv run python eval/generate_geopolitics_questions.py
