@@ -174,7 +174,7 @@ All four methods now meet every metric threshold. Rerank also beats simple on an
 
 **Comparability:** Hit@5 and MRR@5 from attempts 000–014 are not directly comparable with attempt 015 because their denominators differ. Answer accuracy remains comparable because the question set and deterministic judge stayed the same.
 
-## 8. Line-by-line code reading guide
+<!-- ## 8. Line-by-line code reading guide
 
 This appendix maps **every physical line** in the project's Python, TOML, and workflow code files to the responsibility of its statement or logical statement group. Line ranges are contiguous; blank lines belong to the surrounding section. The 50-question JSONL, cached source documents, lockfile, manifests, and Markdown reports are data/documentation rather than executable source; their schema and purpose are explained above.
 
@@ -529,9 +529,9 @@ This is retained scaffolding from the earlier FastAPI-oriented project prompt; i
 | 30–31 | Run all four methods with configured thresholds; runner exit status determines gate outcome. |
 | 32–33 | Always append available evaluation summary to GitHub Actions job summary. |
 
-[`uv.lock`](../uv.lock) is the generated, machine-readable dependency resolution lockfile. It pins the full transitive dependency graph; its individual package records are lock data, not hand-written project logic.
+[`uv.lock`](../uv.lock) is the generated, machine-readable dependency resolution lockfile. It pins the full transitive dependency graph; its individual package records are lock data, not hand-written project logic. -->
 
-## 9. Known limitations worth being transparent about
+## 8. Known limitations worth being transparent about
 
 - The benchmark judge uses normalized exact/token/phrase overlap, not human review or a calibrated semantic judge. It may accept some semantically partial answers and reject some valid paraphrases.
 - Faithfulness scoring looks for substantial lexical overlap with context; it is not claim-level entailment checking.
@@ -545,7 +545,7 @@ This is retained scaffolding from the earlier FastAPI-oriented project prompt; i
 
 These notes distinguish what is implemented today from what would be appropriate hardening for a production deployment.
 
-## 10. Run and inspect
+## 9. Run and inspect
 
 ```powershell
 uv sync
