@@ -25,4 +25,5 @@ See [decisions.md](decisions.md) for the rationale behind the corpus, chunking a
 
 See [project_technical_report.md](reports/project_technical_report.md) for the full implementation walkthrough, method comparison, attempt-by-attempt experiment history, threshold analysis, and limitations.
 
-See [project_guide.md](reports/project_guide.md) for the recruiter-friendly end-to-end guide, experiment rationales, and line-numbered code walkthrough.
+<!-- See [project_guide.md](reports/project_guide.md) for the recruiter-friendly end-to-end guide, experiment rationales, and line-numbered code walkthrough. -->
+See [project_guide.md](reports/project_guide.md) for the end-to-end guide, and experiment rationales.
