@@ -1,4 +1,5 @@
-# RAGEval: Recruiter-Friendly Project Guide
+<!-- # RAGEval: Recruiter-Friendly Project Guide -->
+# RAGEval: Project Guide
 
 ## 1. The project in one minute
 
